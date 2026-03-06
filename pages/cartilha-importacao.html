@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cartilha Interativa de Importação - Hai Logistics">
+  <title>Cartilha Interativa - Hai Logistics</title>
+  
+  <link rel="stylesheet" href="../css/styles.css">
+  <style>
+    /* Page-specific: force all headings/titles white for legibility */
+    main h1, main h2, main h3, main h4, main h5, main h6,
+    .card-header h3, .module-title h2, .module-title h3, .module-header h4,
+    .accordion-header h4, .timeline-item h4, .timeline-item h5, .alert-content h4 {
+      color: var(--white) !important;
+    }
+    /* ensure small subtitles are readable */
+    .module-title p, .card-body p, .timeline-item p, .accordion-body p {
+      color: rgba(255,255,255,0.92) !important;
+    }
+    /* Make inline label titles inside accordions bold/white for clarity */
+    .accordion-body strong, .accordion-body b {
+      color: var(--white) !important;
+      font-weight: 700;
+    }
+    /* Exception: COFINS label should display black text */
+    .cofins-exception { color: #000000 !important; }
+  </style>
+  <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23003366' width='100' height='100'/><text x='50' y='65' font-size='60' font-weight='bold' fill='%23FF8C00' text-anchor='middle'>H</text></svg>">
+</head>
+<body>
+  
+  <header>
+    <div class="header-container">
+      <a href="../index.html" class="logo">
+        <div class="logo-text">
+          <strong>Hai Logistics</strong>
+          <small>Campus Educacional</small>
+        </div>
+      </a>
+      <nav>
+        <a href="../index.html">🏠 Início</a>
+        <a href="tutoriais.html">📖 Tutoriais</a>
+        <a href="cartilha-importacao.html">📚 Cartilha</a>
+        <a href="curso-procomex.html">🎓 Curso Procomex</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+    <!-- ============================================
+         HERO
+         ============================================ -->
+    <section class="hero">
+      <h1>📚 Cartilha Interativa de Importação</h1>
+      <p>Toda a documentação de importação em formato interativo e visual</p>
+    </section>
+
+    <div class="container">
+      
+      <!-- ============================================
+           INTRODUÇÃO
+           ============================================ -->
+      <section style="margin-bottom: 50px;">
+        <div class="alert alert-info">
+          <div class="alert-icon">📖</div>
+          <div class="alert-content">
+            <h4>O que é esta Cartilha?</h4>
+            <p>Esta é a transformação digital da cartilha de importação. Em lugar de um PDF chato e longo, temos uma experiência interativa com cards, módulos e navegação intuitiva. Explore cada seção clicando nos módulos abaixo.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================
+           RESUMO E GLOSSÁRIO (complemento)
+           ============================================ -->
+      <section style="margin-top: 40px; margin-bottom: 60px;">
+        <h2 style="color: var(--white);">Resumo Rápido</h2>
+        <p style="color: rgba(255,255,255,0.92);">Esta cartilha consolida os principais procedimentos e documentos da importação. Use o índice acima para navegar por módulos específicos.</p>
+
+        <h3 style="color: var(--white); margin-top: 20px;">Glossário</h3>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:10px;">
+          <div style="background:#E8F4F8; padding:12px; border-radius:6px;"><strong>FOB</strong><p style="margin:6px 0 0 0;">Free on Board — vendedor entrega a bordo.</p></div>
+          <div style="background:#FFF3E0; padding:12px; border-radius:6px;"><strong>CIF</strong><p style="margin:6px 0 0 0;">Cost, Insurance, Freight — preço com frete e seguro.</p></div>
+          <div style="background:#E8F5E9; padding:12px; border-radius:6px;"><strong>NCM</strong><p style="margin:6px 0 0 0;">Código fiscal que classifica mercadorias.</p></div>
+          <div style="background:#F3E5F5; padding:12px; border-radius:6px;"><strong>DI/DUE</strong><p style="margin:6px 0 0 0;">Declaração de Importação / Declaração Única Eletrônica.</p></div>
+        </div>
+
+        <div style="margin-top:18px; background: rgba(255,255,255,0.03); padding:14px; border-radius:6px;">
+          <p style="color: rgba(255,255,255,0.9); margin:0;"><strong>Contato:</strong> Em caso de dúvidas, fale com o time de operações da Hai Logistics.</p>
+        </div>
+      </section>
+
+      <!-- ============================================
+           ÍNDICE INTERATIVO
+           ============================================ -->
+      <section style="margin-bottom: 50px;">
+        <h2 style="text-align: center; margin-bottom: 40px; color: #003366;">📑 Módulos da Cartilha</h2>
+
+        <div class="grid grid-3">
+          
+          <div class="card animate-on-scroll" onclick="smoothScroll('#modulo-1')" style="cursor: pointer;">
+            <div class="card-header">
+              <h3>1️⃣ Conceitos Básicos</h3>
+            </div>
+            <div class="card-body">
+              <p>Entenda os conceitos fundamentais de importação.</p>
+            </div>
+          </div>
+
+          <div class="card animate-on-scroll" onclick="smoothScroll('#modulo-2')" style="cursor: pointer;">
+            <div class="card-header">
+              <h3>2️⃣ Documentos Essenciais</h3>
+            </div>
+            <div class="card-body">
+              <p>Conheça cada documento necessário para importar.</p>
+            </div>
+          </div>
+
+          <div class="card animate-on-scroll" onclick="smoothScroll('#modulo-3')" style="cursor: pointer;">
+            <div class="card-header">
+              <h3>3️⃣ Processos Passo a Passo</h3>
+            </div>
+            <div class="card-body">
+              <p>Veja o fluxo completo de uma importação.</p>
+            </div>
+          </div>
+
+          <div class="card animate-on-scroll" onclick="smoothScroll('#modulo-4')" style="cursor: pointer;">
+            <div class="card-header">
+              <h3>4️⃣ Classificação e Impostos</h3>
+            </div>
+            <div class="card-body">
+              <p>Aprenda sobre NCM, impostos e cálculos.</p>
+            </div>
+          </div>
+
+          <div class="card animate-on-scroll" onclick="smoothScroll('#modulo-5')" style="cursor: pointer;">
+            <div class="card-header">
+              <h3>5️⃣ Despacho Aduaneiro</h3>
+            </div>
+            <div class="card-body">
+              <p>Tudo sobre o despacho aduaneiro de importação.</p>
+            </div>
+          </div>
+
+          <div class="card animate-on-scroll" onclick="smoothScroll('#modulo-6')" style="cursor: pointer;">
+            <div class="card-header">
+              <h3>6️⃣ Casos Especiais</h3>
+            </div>
+            <div class="card-body">
+              <p>Situações especiais e exceções.</p>
+            </div>
+          </div>
+
+          <div class="card animate-on-scroll" onclick="smoothScroll('#modulo-7')" style="cursor: pointer; border: 2px solid #FF8C00;">
+            <div class="card-header" style="background-color: #FFF3E0;">
+              <h3>7️⃣ Tributos Detalhados</h3>
+            </div>
+            <div class="card-body">
+              <p>Análise aprofundada de todos os impostos (II, IPI, ICMS, PIS, COFINS).</p>
+            </div>
+          </div>
+
+          <div class="card animate-on-scroll" onclick="smoothScroll('#modulo-8')" style="cursor: pointer; border: 2px solid #FF8C00;">
+            <div class="card-header" style="background-color: #FFF3E0;">
+              <h3>8️⃣ Licenças e Órgãos Anuentes</h3>
+            </div>
+            <div class="card-body">
+              <p>Requisitos especiais e agências envolvidas na importação.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============================================
+           MÓDULO 1: CONCEITOS BÁSICOS
+           ============================================ -->
+      <section id="modulo-1" style="scroll-margin-top: 100px;">
+        <div class="module">
+          <div class="module-header">
+            <div class="module-number">1️⃣</div>
+            <div class="module-title">
+              <h2 style="color: var(--white);">Conceitos Básicos de Importação</h2>
+              <p style="color: rgba(255,255,255,0.95);">Entenda os fundamentos</p>
+            </div>
+          </div>
+
+          <div style="padding: var(--spacing-lg);">
+            
+            <h4 style="color: var(--white); margin-top: 20px; margin-bottom: 15px;">🔹 O que é Importação?</h4>
+            <p>Importação é a compra e entrada de produtos estrangeiros em seu país. No Brasil, qualquer pessoa jurídica (empresa) pode importar produtos, desde que regularizada.</p>
+
+            <div style="background-color: #E8F4F8; padding: 15px; border-radius: 6px; margin: 15px 0; border-left: 4px solid #003366;">
+              <strong>Exemplo:</strong> Uma empresa brasileira compra peças de motor de fornecedores da Áustria e trazem para o Brasil para usar na manufatura.
+            </div>
+
+            <h4 style="color: var(--white); margin-top: 20px; margin-bottom: 15px;">🔹 Fluxo Básico de Importação</h4>
+            <div class="timeline">
+              <div class="timeline-item">
+                <h5>1. Negociação e Cotação</h5>
+                <p>Você solicita cotação do fornecedor exterior.</p>
+              </div>
+              <div class="timeline-item">
+                <h5>2. Fechamento da Compra</h5>
+                <p>Negociam condições, preço, forma de pagamento (TT, LC, etc).</p>
+              </div>
+              <div class="timeline-item">
+                <h5>3. Embarque</h5>
+                <p>O fornecedor embarque a mercadoria.</p>
+              </div>
+              <div class="timeline-item">
+                <h5>4. Transporte</h5>
+                <p>A carga viaja até o Brasil (marítimo, aéreo, etc).</p>
+              </div>
+              <div class="timeline-item">
+                <h5>5. Chegada no Brasil</h5>
+                <p>A carga chega no porto ou aeroporto brasileiro.</p>
+              </div>
+              <div class="timeline-item">
+                <h5>6. Despacho Aduaneiro</h5>
+                <p>Realizar o despacho junto à Receita Federal.</p>
+              </div>
+              <div class="timeline-item">
+                <h5>7. Liberação</h5>
+                <p>Carga liberada pela aduana para entrega.</p>
+              </div>
+              <div class="timeline-item">
+                <h5>8. Entrega</h5>
+                <p>Carga entregue ao importador.</p>
+              </div>
+            </div>
+
+            <h4 style="color: var(--white); margin-top: 30px; margin-bottom: 15px;">🔹 Incoterms (Condições de Venda)</h4>
+            <p>Incoterms definem quem paga o frete, seguro e até onde vai a responsabilidade do vendedor.</p>
+            
+            <div class="grid grid-2" style="margin: 15px 0;">
+              <div style="background-color: #FFF3CD; padding: 15px; border-radius: 6px;">
+                <strong>FOB (Free on Board)</strong>
+                <p style="font-size: 0.9rem; margin-top: 8px;">Vendedor coloca a carga no navio. Comprador paga frete.</p>
+              </div>
+              <div style="background-color: #FFF3CD; padding: 15px; border-radius: 6px;">
+                <strong>CIF (Cost, Insurance, Freight)</strong>
+                <p style="font-size: 0.9rem; margin-top: 8px;">Vendedor paga frete até Brasil. Comprador paga alfândega.</p>
+              </div>
+              <div style="background-color: #FFF3CD; padding: 15px; border-radius: 6px;">
+                <strong>DDP (Delivered Duty Paid)</strong>
+                <p style="font-size: 0.9rem; margin-top: 8px;">Vendedor paga tudo. Comprador recebe sem encargos.</p>
+              </div>
+              <div style="background-color: #FFF3CD; padding: 15px; border-radius: 6px;">
+                <strong>EXW (Ex Works)</strong>
+                <p style="font-size: 0.9rem; margin-top: 8px;">Comprador retira no local de origem. Paga tudo.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================
+           MÓDULO 2: DOCUMENTOS ESSENCIAIS
+           ============================================ -->
+      <section id="modulo-2" style="scroll-margin-top: 100px; margin-top: 50px;">
+        <div class="module">
+          <div class="module-header">
+            <div class="module-number">2️⃣</div>
+            <div class="module-title">
+              <h2>Documentos Essenciais para Importar</h2>
+              <p>Conheça cada documento necessário</p>
+            </div>
+          </div>
+
+          <div style="padding: var(--spacing-lg);">
+            
+            <div class="accordion">
+
+              <div class="accordion-item active">
+                <div class="accordion-header">
+                  <h4>📄 Proforma Invoice</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p><strong>O que é:</strong> Uma cotação formal do fornecedor com preço, condições e descrição da mercadoria.</p>
+                  <p><strong>quando usar:</strong> Na negociação inicial com o fornecedor.</p>
+                  <p><strong>Dados improtantes:</strong> Descrição, peso, dimensões, quantidade, preço unitário, incoterm.</p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h4>📄 Invoice Comercial</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p><strong>O que é:</strong> Fatura emitida pelo fornecedor após embarque. Prova a compra e todas as condições comerciais.</p>
+                  <p><strong>Quando usar:</strong> Após fechar a compra com o fornecedor.</p>
+                  <p><strong>Dados importantes:</strong> Número da nota, data, descrição completa, peso, volumes, preço final.</p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h4>📄 Bill of Lading (BL)</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p><strong>O que é:</strong> Documento de transporte marítimo. Prova que a carga foi embarcada no navio.</p>
+                  <p><strong>Quando usar:</strong> Em transporte marítimo.</p>
+                  <p><strong>Dados importantes:</strong> Número do BL, número de containers, pesos, destino, navio.</p>
+                  <p style="margin-top: 10px;"><strong>Variações:</strong></p>
+                  <ul style="margin-left: 20px;">
+                    <li><strong>BL Original:</strong> Assinado pelo armador. Necessário na Alfândega.</li>
+                    <li><strong>BL Cópia:</strong> Cópia do original. Só para informação.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h4>📄 Packing List (Lista de Embalagem)</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p><strong>O que é:</strong> Detalhamento minucioso do que contém cada caixa/container.</p>
+                  <p><strong>Quando usar:</strong> Sempre que possível. Facilita a conferência.</p>
+                  <p><strong>Dados importantes:</strong> Número da caixa, quantidade de itens, peso, dimensões.</p>
+                  <p style="margin-top: 10px;"><strong>Exemplo:</strong></p>
+                  <ul style="margin-left: 20px;">
+                    <li>Caixa 1: 50 unidades de Parafuso tipo A</li>
+                    <li>Caixa 2: 100 unidades de Porca tipo B</li>
+                    <li>Caixa 3: 25 unidades de Arruela tipo C</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h4>📄 Certificado de Origem</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p><strong>O que é:</strong> Documento que certifica o país de origem da mercadoria.</p>
+                  <p><strong>Quando usar:</strong> Quando houver acordo bilateral (Ex: MERCOSUL) ou regulação específica.</p>
+                  <p><strong>Tipos:</strong></p>
+                  <ul style="margin-left: 20px;">
+                    <li><strong>CO Comum:</strong> Certificação simples</li>
+                    <li><strong>CO MERCOSUL:</strong> Para países do Mercosul com redução tarifária</li>
+                    <li><strong>CO Registrado:</strong> Maior peso probante</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h4>📄 Documentos Aduaneiros no Brasil</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p><strong>DI (Declaração de Importação):</strong></p>
+                  <p style="margin-top: 8px;">Documento eletrônico criado no Brasil que formaliza a importação perante a Receita Federal. Precondição para despacho aduaneiro.</p>
+                  
+                  <p style="margin-top: 15px;"><strong>BCE (Borderô de Carga Expressa):</strong></p>
+                  <p style="margin-top: 8px;">Documento de importação para volumes pequeninhos (até 3000 USD). Processo simplificado.</p>
+                  
+                  <p style="margin-top: 15px;"><strong>MIC (Manifesto de Importação de Carga):</strong></p>
+                  <p style="margin-top: 8px;">Relaciona todas as mercadorias embarcadas em um navio/avião.</p>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================
+           MÓDULO 3: PROCESSOS PASSO A PASSO
+           ============================================ -->
+      <section id="modulo-3" style="scroll-margin-top: 100px; margin-top: 50px;">
+        <div class="module">
+          <div class="module-header">
+            <div class="module-number">3️⃣</div>
+            <div class="module-title">
+              <h2>Processos Passo a Passo</h2>
+              <p>Veja o fluxo completo de uma importação</p>
+            </div>
+          </div>
+
+          <div style="padding: var(--spacing-lg);">
+            
+            <div class="tabs-container">
+              <div class="tabs">
+                <button class="tab-button active" data-tab="tab-pre">PRÉ-DESEMBARQUE</button>
+                <button class="tab-button" data-tab="tab-despacho">DESPACHO</button>
+                <button class="tab-button" data-tab="tab-pos">PÓS-DESPACHO</button>
+              </div>
+
+              <div class="tab-content active" data-tab-content="tab-pre">
+                <h4 style="color: #003366; margin: 20px 0;">Fase Pré-Desembarque</h4>
+                <div class="timeline">
+                  <div class="timeline-item">
+                    <h5>1. Contratação de Frete</h5>
+                    <p>Solicite cotação de frete com transportadora e formalize contrato.</p>
+                  </div>
+                  <div class="timeline-item">
+                    <h5>2. Contratação de Seguro</h5>
+                    <p>Se necessário, contratar seguro de carga com corretora/segurador.</p>
+                  </div>
+                  <div class="timeline-item">
+                    <h5>3. Acompanhamento de Embarque</h5>
+                    <p>Acompanhar se a carga está sendo embarcada e receber BL/AWB.</p>
+                  </div>
+                  <div class="timeline-item">
+                    <h5>4. Acompanhamento em Trânsito</h5>
+                    <p>Monitorar a carga durante o transporte (navio, avião, etc).</p>
+                  </div>
+                  <div class="timeline-item">
+                    <h5>5. Aviso de Chegada</h5>
+                    <p>Receber aviso de chegada da carga no porto/aeroporto.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-content" data-tab-content="tab-despacho">
+                <h4 style="color: #003366; margin: 20px 0;">Fase de Despacho Aduaneiro</h4>
+                <div class="timeline">
+                  <div class="timeline-item">
+                    <h5>1. Apresentação de Documentos</h5>
+                    <p>Apresentar Invoice, BL, Packing List e demais documentos.</p>
+                  </div>
+                  <div class="timeline-item">
+                    <h5>2. Abertura da DI</h5>
+                    <p>Criar a Declaração de Importação no sistema da Receita Federal.</p>
+                  </div>
+                  <div class="timeline-item">
+                    <h5>3. Registro da DI</h5>
+                    <p>Sistema analisa automaticamente. DI recebe número de registro.</p>
+                  </div>
+                  <div class="timeline-item">
+                    <h5>4. Conferência Aduaneira</h5>
+                    <p>Aduaneiro analisa e pode solicitar conferência física (amarelo/vermelho) ou liberar (verde).</p>
+                  </div>
+                  <div class="timeline-item">
+                    <h5>5. Pagamento de Impostos</h5>
+                    <p>Se tiver imposto, fazer o pagamento via DARF/GNRE.</p>
+                  </div>
+                  <div class="timeline-item">
+                    <h5>6. Liberação Aduaneira</h5>
+                    <p>Carga recebe visto de liberação da Receita Federal.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-content" data-tab-content="tab-pos">
+                <h4 style="color: #003366; margin: 20px 0;">Fase Pós-Despacho</h4>
+                <div class="timeline">
+                  <div class="timeline-item">
+                    <h5>1. Descarregamento</h5>
+                    <p>Carga é descarregada do navio/avião com fiscalização.</p>
+                  </div>
+                  <div class="timeline-item">
+                    <h5>2. Armazenagem Temporária</h5>
+                    <p>Se necessário, armazenar na alfândega até liberação total.</p>
+                  </div>
+                  <div class="timeline-item">
+                    <h5>3. Entrega</h5>
+                    <p>Carga é entregue ao importador ou seu endereço.</p>
+                  </div>
+                  <div class="timeline-item">
+                    <h5>4. Conferência Final</h5>
+                    <p>Importador confere se tudo chegou conforme solicitado.</p>
+                  </div>
+                  <div class="timeline-item">
+                    <h5>5. Documentação Final</h5>
+                    <p>Guardar todos os comprovantes para auditoria/fiscal.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================
+           MÓDULO 4: CLASSIFICAÇÃO E IMPOSTOS
+           ============================================ -->
+      <section id="modulo-4" style="scroll-margin-top: 100px; margin-top: 50px;">
+        <div class="module">
+          <div class="module-header">
+            <div class="module-number">4️⃣</div>
+            <div class="module-title">
+              <h2>Classificação e Impostos</h2>
+              <p>NCM, alíquotas e cálculos</p>
+            </div>
+          </div>
+
+          <div style="padding: var(--spacing-lg);">
+            
+            <h4 style="color: #003366; margin-top: 0; margin-bottom: 15px;">📊 O que é NCM (Nomenclatura Comum do Mercosul)?</h4>
+            <p>NCM é um código de 8 dígitos que classifica qualquer produto para fins aduaneiros e de cálculo de impostos.</p>
+
+            <div style="background-color: var(--light-blue); padding: 15px; border-radius: 6px; margin: 15px 0;">
+              <strong>Exemplo:</strong> 7321.90.00 = Outros artigos de ferro/aço (como fogão, aquecedor)
+            </div>
+
+            <h4 style="color: #003366; margin-top: 20px; margin-bottom: 15px;">💰 Impostos na Importação</h4>
+            
+            <div class="grid grid-2">
+              <div style="background-color: #E8F5E9; padding: 15px; border-radius: 6px;">
+                <h5 style="color: #2E7D32; margin-bottom: 10px;">II (Imposto de Importação)</h5>
+                <p style="font-size: 0.9rem;">Calculado sobre o valor CIF (frete + seguro inclusos).</p>
+                <p style="font-size: 0.9rem; margin-top: 8px;"><strong>Alíquota:</strong> Varia de 0% a 100% conforme NCM.</p>
+              </div>
+
+              <div style="background-color: #F3E5F5; padding: 15px; border-radius: 6px;">
+                <h5 style="color: #7B1FA2; margin-bottom: 10px;">ICMS (Imposto sobre Circulação)</h5>
+                <p style="font-size: 0.9rem;">Incide sobre o total (valor + frete + II).</p>
+                <p style="font-size: 0.9rem; margin-top: 8px;"><strong>Alíquota:</strong> 18% (ou conforme estado de destino).</p>
+              </div>
+
+              <div style="background-color: #E3F2FD; padding: 15px; border-radius: 6px;">
+                <h5 style="color: #1565C0; margin-bottom: 10px;">PIS (Programa de Integração Social)</h5>
+                <p style="font-size: 0.9rem;">Calculado sobre a base + II + ICMS.</p>
+                <p style="font-size: 0.9rem; margin-top: 8px;"><strong>Alíquota:</strong> 1,65% (geralmente).</p>
+              </div>
+
+              <div style="background-color: #FFF3E0; padding: 15px; border-radius: 6px;">
+                <h5 class="cofins-exception" style="margin-bottom: 10px;">COFINS (Contribuição para Financiamento)</h5>
+                <p class="cofins-exception" style="font-size: 0.9rem;">Calculado sobre a base + II + ICMS.</p>
+                <p class="cofins-exception" style="font-size: 0.9rem; margin-top: 8px;"><strong>Alíquota:</strong> 7,6% (geralmente).</p>
+              </div>
+            </div>
+
+            <div class="alert alert-warning" style="margin-top: 20px;">
+              <div class="alert-icon">💡</div>
+              <div class="alert-content">
+                <h4>Exemplo de Cálculo</h4>
+                <p><strong>Mercadoria:</strong> 100 unidades de Parafusos (NCM: 7318.15.20)</p>
+                <p><strong>Valor FOB (faturado):</strong> USD 1.000</p>
+                <p><strong>Frete:</strong> USD 200</p>
+                <p><strong>Seguro:</strong> USD 50</p>
+                <p style="margin-top: 8px;"><strong>Base CIF:</strong> USD 1.250 = R$ 6.250 (cotação 1 USD = 5 BRL)</p>
+                <p style="margin-top: 8px;"><strong>II (20%):</strong> R$ 1.250</p>
+                <p><strong>ICMS (18%):</strong> (6.250 + 1.250) × 18% = R$ 1.350</p>
+                <p style="margin-top: 8px;"><strong>TOTAL DE IMPOSTOS:</strong> R$ 2.600 (aproximadamente)</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================
+           MÓDULO 5: DESPACHO ADUANEIRO
+           ============================================ -->
+      <section id="modulo-5" style="scroll-margin-top: 100px; margin-top: 50px;">
+        <div class="module">
+          <div class="module-header">
+            <div class="module-number">5️⃣</div>
+            <div class="module-title">
+              <h2>Despacho Aduaneiro</h2>
+              <p>Tudo que você precisa saber sobre a Alfândega</p>
+            </div>
+          </div>
+
+          <div style="padding: var(--spacing-lg);">
+            
+            <h4 style="color: #003366; margin-top: 0; margin-bottom: 15px;">🟢🟡🔴 Os Canais de Conferência</h4>
+            <p>A Aduana pode escolher automaticamente um canal para conferência:</p>
+
+            <div class="grid grid-3" style="margin: 20px 0;">
+              <div style="background-color: #D1E7DD; padding: 20px; border-radius: 8px; text-align: center; border-left: 5px solid #27AE60;">
+                <h5 style="color: #27AE60; margin: 0 0 10px 0;">🟢 CANAL VERDE</h5>
+                <p style="margin: 0; font-size: 0.9rem;"><strong>Liberação Automática</strong></p>
+                <p style="margin: 5px 0; font-size: 0.85rem;">Sem conferência física. Carga liberada imediatamente.</p>
+              </div>
+
+              <div style="background-color: #FFF3CD; padding: 20px; border-radius: 8px; text-align: center; border-left: 5px solid #F39C12;">
+                <h5 style="color: #F39C12; margin: 0 0 10px 0;">🟡 CANAL AMARELO</h5>
+                <p style="margin: 0; font-size: 0.9rem;"><strong>Conferência Documental</strong></p>
+                <p style="margin: 5px 0; font-size: 0.85rem;">Aduaneiro analisa documentos. Sem física (geralmente).</p>
+              </div>
+
+              <div style="background-color: #F8D7DA; padding: 20px; border-radius: 8px; text-align: center; border-left: 5px solid #E74C3C;">
+                <h5 style="color: #E74C3C; margin: 0 0 10px 0;">🔴 CANAL VERMELHO</h5>
+                <p style="margin: 0; font-size: 0.9rem;"><strong>Conferência Física Integral</strong></p>
+                <p style="margin: 5px 0; font-size: 0.85rem;">Abretura de volumes e análise detalhada.</p>
+              </div>
+            </div>
+
+            <h4 style="color: #003366; margin-top: 30px; margin-bottom: 15px;">✅ Documentação Necessária</h4>
+            <ul style="padding-left: 20px; line-height: 2;">
+              <li>✓ Factura/Invoice original ou cópia autenticada</li>
+              <li>✓ Bill of Lading (BL) ou Airwaybill (AWB)</li>
+              <li>✓ Packing List (listagem de volumes)</li>
+              <li>✓ Certificado de Origem (quando aplicável)</li>
+              <li>✓ Certificados/atestados técnicos (se exigido)</li>
+              <li>✓ Comprovante de pagamento de frete/seguro</li>
+            </ul>
+
+            <h4 style="color: #003366; margin-top: 30px; margin-bottom: 15px;">⏱️ Prazos Importantes</h4>
+            <div class="alert alert-info">
+              <div class="alert-icon">📅</div>
+              <div class="alert-content">
+                <ul style="margin: 0; padding-left: 20px;">
+                  <li><strong>Armazenagem TPS (Terminais):</strong> 15 dias gratuitos; depois R$ por dia</li>
+                  <li><strong>DI (Declaração):</strong> Deve ser aberta até 90 dias após chegada</li>
+                  <li><strong>Pagamento de impostos:</strong> Até 10 dias após avaliação</li>
+                  <li><strong>Despecho completo:</strong> Geralmente 5-10 dias úteis</li>
+                </ul>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================
+           MÓDULO 6: CASOS ESPECIAIS
+           ============================================ -->
+      <section id="modulo-6" style="scroll-margin-top: 100px; margin-top: 50px; margin-bottom: 50px;">
+        <div class="module">
+          <div class="module-header">
+            <div class="module-number">6️⃣</div>
+            <div class="module-title">
+              <h2>Casos Especiais e Exceções</h2>
+              <p>Situações que fogem do padrão</p>
+            </div>
+          </div>
+
+          <div style="padding: var(--spacing-lg);">
+            
+            <div class="accordion">
+              
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h4>📦 Importação Acima de USD 3.000</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p>Para importações acima de USD 3.000, é obrigatório:</p>
+                  <ul style="margin: 10px 0; padding-left: 20px;">
+                    <li>Abertura de DI (Declaração de Importação)</li>
+                    <li>Participação de despachante aduaneiro</li>
+                    <li>Registro em sistema da Receita Federal</li>
+                    <li>Possível conferência física</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h4>✈️ Importação Aérea (Rápida)</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p>Importações por via aérea são mais rápidas, mas mais caras:</p>
+                  <ul style="margin: 10px 0; padding-left: 20px;">
+                    <li>Usuário AWB em vez de BL</li>
+                    <li>Processo de despacho simplificado</li>
+                    <li>Entrega em 2-3 dias (ao invés de 15-30 dias)</li>
+                    <li>Perfeito para produtos de alto valor/urgência</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h4>🏭 Regime de Drawback</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p>Suspensão de impostos para importações que serão reexportadas:</p>
+                  <p style="margin-top: 8px;"><strong>Uso:</strong> Empresas que importam matéria-prima para manufaturar e exportar produtos finais.</p>
+                  <p style="margin-top: 8px;"><strong>Benefício:</strong> Redução significativa de custos operacionais.</p>
+                  <p style="margin-top: 8px;"><strong>Controle:</strong> Receita Federal controla via "lastro de exportação".</p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h4>⚙️ Regime Aduaneiro Especial</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p>Existem alguns regimes especiais de importação:</p>
+                  <ul style="margin: 10px 0; padding-left: 20px;">
+                    <li><strong>Entreposto:</strong> Armazenar sem pagar impostos</li>
+                    <li><strong>Importação Temporária:</strong> Para eventos ou empréstimos</li>
+                    <li><strong>Substituição Tributária:</strong> Responsável substituto autorizado</li>
+                    <li><strong>Sistema ASP:</strong> Armazenagem de Produto Sujeito a Regime Especial</li>
+                  </ul>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================
+           MÓDULO 7: TRIBUTOS DETALHADOS
+           ============================================ -->
+      <section id="modulo-7" style="scroll-margin-top: 100px; margin-top: 50px;">
+        <div class="module" style="border-left: 6px solid #FF8C00;">
+          <div class="module-header">
+            <div class="module-number" style="background-color: #FFF3E0; color: #FF8C00;">7️⃣</div>
+            <div class="module-title">
+              <h2>Tributos Detalhados na Importação</h2>
+              <p>Análise completa de cada imposto envolvido</p>
+            </div>
+          </div>
+
+          <div style="padding: var(--spacing-lg);">
+            
+            <div class="accordion">
+              
+              <div class="accordion-item active">
+                <div class="accordion-header">
+                  <h4>1️⃣ II - Imposto de Importação</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p><strong>O que é:</strong> Tributo federal que protege a indústria brasileira de concorrência estrangeira.</p>
+                  
+                  <h5 style="color: #003366; margin-top: 15px;">📊 Fórmula de Cálculo:</h5>
+                  <div style="background-color: #FFF3E0; padding: 15px; border-radius: 6px; margin: 10px 0;">
+                    <p style="margin: 0; font-family: 'Monaco', monospace; line-height: 1.6;">
+                      II = Valor CIF × Alíquota (%) do NCM<br><br>
+                      <strong>CIF = Valor FOB + Frete + Seguro</strong>
+                    </p>
+                  </div>
+
+                  <h5 style="color: #003366; margin-top: 15px;">📈 Alíquotas Comuns:</h5>
+                  <ul style="padding-left: 20px; line-height: 2;">
+                    <li>0% - Produtos essenciais (alimentos básicos, alguns medicamentos)</li>
+                    <li>5-10% - Matérias-primas industriais</li>
+                    <li>15-20% - Produtos industrializados</li>
+                    <li>30-50% - Produtos importados similares (protecionismo)</li>
+                    <li>Até 100% - Produtos com restrição estratégica</li>
+                  </ul>
+
+                  <p style="margin-top: 15px;"><strong>💡 Exemplo:</strong> Peças de aço com NCM 7326.20.00</p>
+                  <div style="background-color: #E8F5E9; padding: 12px; border-radius: 4px; margin-top: 10px;">
+                    <p style="margin: 5px 0; font-size: 0.9rem;">FOB: USD 1.000<br>
+                    Frete: USD 150<br>
+                    Seguro: USD 50<br>
+                    CIF: USD 1.200 = R$ 6.000 (taxa 1 USD/5 BRL)<br><br>
+                    <strong>Alíquota II: 15%</strong><br>
+                    II = 6.000 × 15% = <strong>R$ 900</strong>
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h4>2️⃣ IPI - Imposto sobre Produto Industrializado</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p><strong>O que é:</strong> Imposto federal sobre produtos industrializados importados ou fabricados no Brasil.</p>
+                  
+                  <h5 style="color: #003366; margin-top: 15px;">📊 Base de Cálculo:</h5>
+                  <p>IPI = (Valor CIF + II) × Alíquota (%)</p>
+
+                  <h5 style="color: #003366; margin-top: 15px;">📈 Produtos que incidem IPI:</h5>
+                  <ul style="padding-left: 20px; line-height: 1.8;">
+                    <li>✓ Eletrônicos (TVs, computadores, telefones)</li>
+                    <li>✓ Bebidas (exceto água e leite)</li>
+                    <li>✓ Cosméticos e perfumaria</li>
+                    <li>✓ Cigarros e fumo</li>
+                    <li>✓ Autopeças e automóveis</li>
+                    <li>✓ Produtos de higiene</li>
+                    <li>✗ Não incide: alimentos, medicamentos, agropecuário (geralmente)</li>
+                  </ul>
+
+                  <h5 style="color: #003366; margin-top: 15px;">⚠️ Isenções e Suspensões:</h5>
+                  <p>Mercadorias importadas podem ser suspensas (não pagam IPI na importação) se:</p>
+                  <ul style="padding-left: 20px; line-height: 1.8;">
+                    <li>Importadas por projeto (PADIS, SUDENE, etc)</li>
+                    <li>Matérias-primas para indústrias beneficiadas</li>
+                    <li>Equipamentos para instituições científicas</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h4>3️⃣ ICMS - Imposto sobre Circulação de Mercadorias</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p><strong>O que é:</strong> Imposto estadual. Cobrado a cada circulação (transferência) de mercadoria.</p>
+                  
+                  <h5 style="color: #003366; margin-top: 15px;">📊 Base de Cálculo para Importação:</h5>
+                  <div style="background-color: #E3F2FD; padding: 15px; border-radius: 6px; margin: 10px 0;">
+                    <p style="margin: 0; font-family: 'Monaco', monospace; line-height: 1.6;">
+                      ICMS = (CIF + II + IPI) × Alíquota (%)<br><br>
+                      <strong>Alíquota padrão: 18% (varia por estado de destino)</strong><br>
+                      • São Paulo: 18%<br>
+                      • Minas Gerais: 13%<br>
+                      • Rio de Janeiro: 18%
+                    </p>
+                  </div>
+
+                  <h5 style="color: #003366; margin-top: 15px;">💡 Exemplo Completo:  "</h5>
+                  <div style="background-color: #F3E5F5; padding: 15px; border-radius: 6px; margin: 10px 0;">
+                    <p style="margin: 0; font-size: 0.9rem;">
+                      <strong>Importação de Eletrônicos (Notebook)</strong><br>
+                      FOB: USD 800<br>
+                      Frete + Seguro: USD 200<br>
+                      CIF: USD 1.000 = R$ 5.000<br><br>
+                      <strong>II (20%):</strong> 5.000 × 20% = R$ 1.000<br>
+                      <strong>IPI (15%):</strong> (5.000 + 1.000) × 15% = R$ 900<br>
+                      <strong>ICMS (18%):</strong> (5.000 + 1.000 + 900) × 18% = R$ 1.242<br><br>
+                      <strong>Total de Tributos:</strong> R$ 3.142 (~63% do valor CIF)
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h4>4️⃣ PIS - Programa de Integração Social</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p><strong>O que é:</strong> Contribuição federal para financiamento de programas sociais.</p>
+                  
+                  <h5 style="color: #003366; margin-top: 15px;">📊 Fórmula:</h5>
+                  <p>PIS = (Valor CIF + II + ICMS) × Alíquota (%)</p>
+
+                  <h5 style="color: #003366; margin-top: 15px;">📈 Alíquota:</h5>
+                  <p><strong>1,65%</strong> (alíquota padrão para importação)</p>
+
+                  <p style="margin-top: 15px;"><strong>⚠️ Importante:</strong> PIS e COFINS podem ser acumulativos, aumentando significativamente a carga tributária.</p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header">
+                    <h4 class="cofins-exception">5️⃣ COFINS - Contribuição para Financiamento da Seguridade Social</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p><strong>O que é:</strong> Outra contribuição ao governo federal para financiamento social.</p>
+                  
+                  <h5 style="color: #003366; margin-top: 15px;">📊 Fórmula:</h5>
+                  <p>COFINS = (Valor CIF + II + ICMS) × Alíquota (%)</p>
+
+                  <h5 style="color: #003366; margin-top: 15px;">📈 Alíquota:</h5>
+                  <p><strong>7,6%</strong> (alíquota padrão para importação)</p>
+
+                  <p style="margin-top: 15px;"><strong>💡 Nota:</strong> PIS (1,65%) + COFINS (7,6%) = <strong>9,25%</strong> adicional sobre a base!</p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h4>⚠️ Outros Tributos: Antidumping, CIDE, Medidas Compensatórias</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <h5 style="color: #003366; margin-bottom: 15px;">Existem tributos adicionais em casos específicos:</h5>
+
+                  <div style="background-color: #F8D7DA; padding: 15px; border-radius: 6px; margin-bottom: 15px;">
+                    <h6 style="color: #B71C1C; margin: 0 0 8px 0;">🛡️ Antidumping</h6>
+                    <p style="margin: 0; font-size: 0.9rem;">Imposto adicional quando produto é vendido abaixo de preço de custo (dumping). Protege indústrias brasileiras de práticas desleais.</p>
+                  </div>
+
+                  <div style="background-color: #FCE4EC; padding: 15px; border-radius: 6px; margin-bottom: 15px;">
+                    <h6 style="color: #C2185B; margin: 0 0 8px 0;">⛽ CIDE - Combustíveis</h6>
+                    <p style="margin: 0; font-size: 0.9rem;">Contribuição sobre importação de gasolina, diesel e combustíveis. Especificamente para combustíveis.</p>
+                  </div>
+
+                  <div style="background-color: #E1BEE7; padding: 15px; border-radius: 6px;">
+                    <h6 style="color: #6A1B9A; margin: 0 0 8px 0;">⚙️ Medidas Compensatórias</h6>
+                    <p style="margin: 0; font-size: 0.9rem;">Impostos adicionais contra subsídios internacionais indevidos ou práticas de dumping estruturado.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================
+           MÓDULO 8: LICENÇAS E ÓRGÃOS ANUENTES
+           ============================================ -->
+      <section id="modulo-8" style="scroll-margin-top: 100px; margin-top: 50px;">
+        <div class="module" style="border-left: 6px solid #FF8C00;">
+          <div class="module-header">
+            <div class="module-number" style="background-color: #FFF3E0; color: #FF8C00;">8️⃣</div>
+            <div class="module-title">
+              <h2>Licenças de Importação e Órgãos Anuentes</h2>
+              <p>Requisitos especiais e agências envolvidas</p>
+            </div>
+          </div>
+
+          <div style="padding: var(--spacing-lg);">
+            
+            <h4 style="color: #003366; margin-bottom: 15px;">🔐 O que é uma Licença de Importação?</h4>
+            <p>Licença de Importação (LI) é um documento eletrônico que autoriza a entrada de determinadas mercadorias no Brasil. É obrigatória para produtos sensíveis, controlados ou sujeitos a restrições.</p>
+
+            <div class="alert alert-warning" style="margin: 20px 0;">
+              <div class="alert-icon">⚠️</div>
+              <div class="alert-content">
+                <p><strong>Quando é necessária:</strong> Nem todas as importações exigem licença, mas quando exigida, é INDISPENSÁVEL. Sem licença, a DI não pode ser aberta.</p>
+              </div>
+            </div>
+
+            <h4 style="color: #003366; margin-top: 30px; margin-bottom: 15px;">📋 Produtos que Exigem Licença de Importação</h4>
+
+            <div class="grid grid-2">
+              <div style="background-color: #E8F5E9; padding: 15px; border-radius: 6px;">
+                <h5 style="color: #2E7D32; margin: 0 0 10px 0;">🚫 Produtos Controlados</h5>
+                <ul style="margin: 0; padding-left: 20px; font-size: 0.9rem; line-height: 1.6;">
+                  <li>Armas e munições</li>
+                  <li>Produtos radioativos</li>
+                  <li>Químicos perigosos</li>
+                  <li>Explosivos</li>
+                </ul>
+              </div>
+
+              <div style="background-color: #E3F2FD; padding: 15px; border-radius: 6px;">
+                <h5 style="color: #1565C0; margin: 0 0 10px 0;">💊 Produtos de Saúde</h5>
+                <ul style="margin: 0; padding-left: 20px; font-size: 0.9rem; line-height: 1.6;">
+                  <li>Medicamentos</li>
+                  <li>Vacinas</li>
+                  <li>Sangue e hemocomponentes</li>
+                  <li>Cosméticos (alguns)</li>
+                </ul>
+              </div>
+
+              <div style="background-color: #FCE4EC; padding: 15px; border-radius: 6px;">
+                <h5 style="color: #C2185B; margin: 0 0 10px 0;">🌾 Produtos Agrícolas</h5>
+                <ul style="margin: 0; padding-left: 20px; font-size: 0.9rem; line-height: 1.6;">
+                  <li>Sementes</li>
+                  <li>Agrotóxicos</li>
+                  <li>Fertilizantes (alguns)</li>
+                  <li>Alimentos congelados/processados</li>
+                </ul>
+              </div>
+
+              <div style="background-color: #FFF3E0; padding: 15px; border-radius: 6px;">
+                <h5 style="color: #E65100; margin: 0 0 10px 0;">📦 Produtos Diversos</h5>
+                <ul style="margin: 0; padding-left: 20px; font-size: 0.9rem; line-height: 1.6;">
+                  <li>Orgânicos modificados geneticamente (OGMs)</li>
+                  <li>Produtos de madeira (controle florestal)</li>
+                  <li>Ouro (controle BACEN)</li>
+                </ul>
+              </div>
+            </div>
+
+            <h4 style="color: #003366; margin-top: 30px; margin-bottom: 15px;">🏛️ Órgãos Anuentes (Intervenientes)</h4>
+            <p>Além da Receita Federal, outras agências podem intervir no processo de importação conforme o tipo de mercadoria:</p>
+
+            <div class="accordion">
+              
+              <div class="accordion-item active">
+                <div class="accordion-header">
+                  <h4>ANVISA - Agência Nacional de Vigilância Sanitária</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p><strong>Controla:</strong> Medicamentos, cosméticos, alimentos, saneantes, produtos de higiene.</p>
+                  <p><strong>Licença necessária:</strong> Sim, para medicamentos e alguns cosméticos.</p>
+                  <p><strong>Documentação:</strong> Registro na ANVISA, notificação, certificado de licença de funcionamento do fabricante.</p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h4>MAPA - Ministério da Agricultura</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p><strong>Controla:</strong> Produtos agropecuários, sementes, plantas, alimentos derivados de animais.</p>
+                  <p><strong>Licença necessária:</strong> Sim, para sementes, plantas vivas, carne, derivados.</p>
+                  <p><strong>Documentação:</strong> Certificado de origem, análise fitossanitária, certificado zoossanitário.</p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h4>IBAMA - Instituto Brasileiro de Meio Ambiente</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p><strong>Controla:</strong> Espécies ameaçadas, madeira, produtos de fauna e flora.</p>
+                  <p><strong>Licença necessária:</strong> Sim, para produtos de origem animal/vegetal protegidos.</p>
+                  <p><strong>Documentação:</strong> Certificado CITES (quando aplicável), licença ambiental.</p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h4>INMETRO - Instituto Nacional de Metrologia</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p><strong>Controla:</strong> Equipamentos eletroeletrônicos, gases, produtos de segurança.</p>
+                  <p><strong>Licença necessária:</strong> Sim, para produtos com regulamentação técnica obrigatória.</p>
+                  <p><strong>Documentação:</strong> Certificado de conformidade, testes técnicos.</p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <div class="accordion-header">
+                  <h4>COINTER - Comissão de Tecelagem</h4>
+                  <span class="accordion-icon">▼</span>
+                </div>
+                <div class="accordion-body">
+                  <p><strong>Controla:</strong> Produtos têxteis, roupas, tecidos.</p>
+                  <p><strong>Licença necessária:</strong> Sim, frequentemente para controle de quotas e dumping.</p>
+                  <p><strong>Documentação:</strong> Aprovação da licença de importação de têxtil.</p>
+                </div>
+              </div>
+
+            </div>
+
+            <h4 style="color: #003366; margin-top: 30px; margin-bottom: 15px;">✅ Checklist: Antes de Solicitar Licença</h4>
+            <div style="background-color: #E8F5E9; padding: 20px; border-radius: 8px;">
+              <label style="display: block; margin-bottom: 10px; cursor: pointer;">
+                <input type="checkbox"> Identifique o NCM correto da mercadoria
+              </label>
+              <label style="display: block; margin-bottom: 10px; cursor: pointer;">
+                <input type="checkbox"> Verifique se exige licença (consultar SISCOMEX ou órgão)
+              </label>
+              <label style="display: block; margin-bottom: 10px; cursor: pointer;">
+                <input type="checkbox"> Obtenha certificados do país de origem (se exigido)
+              </label>
+              <label style="display: block; margin-bottom: 10px; cursor: pointer;">
+                <input type="checkbox"> Solicite a licença com antecedência (pode demorar 2-4 semanas)
+              </label>
+              <label style="display: block; margin-bottom: 10px; cursor: pointer;">
+                <input type="checkbox"> Registre o número da licença na DI
+              </label>
+              <label style="display: block; cursor: pointer;">
+                <input type="checkbox"> Mantenha cópia da licença com a documentação
+              </label>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+  </main>
+
+  <!-- ============================================
+       RODAPÉ
+       ============================================ -->
+  <footer>
+    <div class="footer-content">
+      <h3>Hai Logistics - Campus Educacional</h3>
+      <p>Movendo seu Sucesso em Logística Internacional</p>
+      
+      <div class="footer-links">
+        <a href="../index.html">Início</a>
+        <a href="tutoriais.html">Tutoriais</a>
+        <a href="cartilha-importacao.html">Cartilha</a>
+        <a href="curso-procomex.html">Curso Procomex</a>
+        <a href="https://www.hailogistics.com.br" target="_blank">Site Oficial</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Hai Logistics. Todos os direitos reservados.</p>
+        <p>Desenvolvido com ❤️ para o sucesso operacional</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script>
+    // Função para scroll suave
+    function smoothScroll(selector) {
+      const element = document.querySelector(selector);
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+  </script>
+
+</body>
+</html>

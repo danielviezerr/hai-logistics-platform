@@ -1,0 +1,41 @@
+# Dependency directories
+node_modules/
+.venv/
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+.directory
+
+# Arquivos de conteúdo/documentação (manter apenas código web)
+*.txt
+*.py
+*.md (exceto README.md)
+.env
+
+# Pasta de build/dist (se houver)
+dist/
+build/
+
+# Geradores de conteúdo
+extract_pdfs.py
+
+# Documentação auxiliar
+CONTEUDO_HTML_COMPLETO.md
+INTEGRAÇÃO_COMPLETADA.md
+RESUMO_CONTEUDO_CRIADO.md
+UPGRADE_DESIGN_2026.md
+cartilha_completa.txt
+cartilha_extraida.txt
+pdf_content.txt
+pdf_content_full.txt

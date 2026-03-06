@@ -1,0 +1,1477 @@
+<style>
+  main {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+  }
+
+  .container-course {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+  }
+
+  .hero-section {
+    background: linear-gradient(135deg, #0f3460 0%, #1a1a2e 100%);
+    padding: 60px 40px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    text-align: center;
+    border-left: 5px solid #e94560;
+  }
+
+  .hero-section h1 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+  }
+
+  .hero-section p {
+    font-size: 1.2rem;
+    color: #b0b0b0;
+    margin-bottom: 20px;
+  }
+
+  .progress-bar {
+    background: #2d4059;
+    height: 10px;
+    border-radius: 5px;
+    margin: 30px 0;
+    overflow: hidden;
+  }
+
+  .progress-fill {
+    background: linear-gradient(90deg, #e94560, #ff6b7a);
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s ease;
+    border-radius: 5px;
+  }
+
+  .module-box {
+    background: #16213e;
+    border: 1px solid #2d4059;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+
+  .module-box:hover {
+    border-color: #e94560;
+    box-shadow: 0 5px 15px rgba(233, 69, 96, 0.1);
+  }
+
+  .module-header-box {
+    padding: 25px;
+    background: #0f3460;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .module-header-box h3 {
+    margin: 0;
+    font-size: 1.3rem;
+  }
+
+  .module-icon {
+    font-size: 2rem;
+    margin-right: 15px;
+  }
+
+  .module-title-group {
+    flex: 1;
+  }
+
+  .expand-icon {
+    font-size: 1.5rem;
+    color: #e94560;
+    transition: transform 0.3s ease;
+  }
+
+  .module-box.expanded .expand-icon {
+    transform: rotate(180deg);
+  }
+
+  .module-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+
+  .module-box.expanded .module-content {
+    max-height: 3000px;
+  }
+
+  .module-body {
+    padding: 30px;
+    background: #16213e;
+  }
+
+  .content-text {
+    color: #e0e0e0;
+    margin-bottom: 20px;
+    line-height: 1.8;
+  }
+
+  .alert {
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border-left: 4px solid;
+    display: flex;
+    gap: 15px;
+  }
+
+  .alert-info {
+    background: rgba(52, 152, 219, 0.1);
+    border-color: #3498db;
+  }
+
+  .alert-success {
+    background: rgba(39, 174, 96, 0.1);
+    border-color: #27ae60;
+  }
+
+  .alert-warning {
+    background: rgba(241, 196, 15, 0.1);
+    border-color: #f39c12;
+  }
+
+  .alert-danger {
+    background: rgba(231, 76, 60, 0.1);
+    border-color: #e74c3c;
+  }
+
+  .alert-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+  }
+
+  .alert-content {
+    color: #ffffff;
+  }
+
+  .alert-content p {
+    margin: 0;
+  }
+
+  .alert-content h4 {
+    color: #ffffff;
+    margin-top: 0;
+    margin-bottom: 10px;
+  }
+
+  .alert-content ul {
+    margin: 10px 0;
+    padding-left: 20px;
+  }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+  }
+
+  .card {
+    background: #16213e;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 3px solid #e94560;
+    transition: all 0.3s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(233, 69, 96, 0.15);
+  }
+
+  .card h4 {
+    color: #ffffff;
+    margin-top: 0;
+    margin-bottom: 10px;
+  }
+
+  .card p {
+    color: #b0b0b0;
+    margin: 0;
+    font-size: 0.95rem;
+  }
+
+  .timeline {
+    position: relative;
+    padding: 20px 0;
+    margin: 30px 0;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 30px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #e94560;
+  }
+
+  .timeline-item {
+    margin-bottom: 30px;
+    padding-left: 90px;
+    position: relative;
+  }
+
+  .timeline-marker {
+    position: absolute;
+    left: 0;
+    width: 60px;
+    height: 60px;
+    background: #0f3460;
+    border: 3px solid #e94560;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #e94560;
+    font-weight: bold;
+    font-size: 0.85rem;
+  }
+
+  .timeline-content {
+    background: #16213e;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 3px solid #e94560;
+  }
+
+  .timeline-content h4 {
+    color: #ffffff;
+    margin-top: 0;
+    margin-bottom: 8px;
+  }
+
+  .timeline-content p {
+    color: #b0b0b0;
+    margin: 0;
+  }
+
+  .list-styled {
+    margin: 15px 0;
+    padding-left: 30px;
+  }
+
+  .list-styled li {
+    color: #e0e0e0;
+    margin-bottom: 10px;
+  }
+
+  .table-responsive {
+    overflow-x: auto;
+    margin: 20px 0;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #16213e;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  thead {
+    background: #0f3460;
+  }
+
+  th {
+    padding: 15px;
+    text-align: left;
+    color: #e94560;
+    font-weight: 600;
+    border-bottom: 2px solid #e94560;
+  }
+
+  td {
+    padding: 12px 15px;
+    color: #e0e0e0;
+    border-bottom: 1px solid #2d4059;
+  }
+
+  tr:hover {
+    background: #1a4d6d;
+  }
+
+  .badge {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin: 5px;
+  }
+
+  .badge-level {
+    background: rgba(233, 69, 96, 0.2);
+    color: #ff6b7a;
+    border: 1px solid #e94560;
+  }
+
+  .badge-time {
+    background: rgba(39, 174, 96, 0.2);
+    color: #2ecc71;
+    border: 1px solid #27ae60;
+  }
+
+  .navbar {
+    background: #0f3460;
+    padding: 15px 0;
+    border-bottom: 2px solid #e94560;
+    margin-bottom: 0;
+  }
+
+  .nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .nav-logo {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.3rem;
+  }
+
+  .nav-logo a {
+    color: #ffffff;
+    text-decoration: none;
+  }
+
+  nav {
+    display: flex;
+    gap: 25px;
+  }
+
+  nav a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+
+  nav a:hover {
+    color: #e94560;
+  }
+
+  .footer {
+    background: #0f3460;
+    color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 60px;
+    border-top: 2px solid #e94560;
+  }
+
+  .footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+  }
+
+  .footer-links a {
+    color: #e0e0e0;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+
+  .footer-links a:hover {
+    color: #e94560;
+  }
+
+  .btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+  }
+
+  .btn-primary {
+    background: #e94560;
+    color: #ffffff;
+  }
+
+  .btn-primary:hover {
+    background: #d63d52;
+  }
+
+  @media (max-width: 768px) {
+    .hero-section {
+      padding: 40px 20px;
+    }
+
+    .hero-section h1 {
+      font-size: 1.8rem;
+    }
+
+    .module-header-box {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .expand-icon {
+      position: absolute;
+      right: 20px;
+      top: 25px;
+    }
+
+    nav {
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
+</style>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo"><a href="../index.html">📦 Hai Logistics</a></div>
+    <nav>
+      <a href="../index.html">Início</a>
+      <a href="tutoriais.html">Tutoriais</a>
+      <a href="cartilha-importacao.html">Cartilha</a>
+      <a href="curso-procomex.html" style="color: #e94560;">Procomex</a>
+    </nav>
+  </div>
+</nav>
+
+<main>
+  <div class="container-course">
+
+    <section class="hero-section">
+      <h1>🎓 Curso Completo: Sistema Procomex de Importação</h1>
+      <p>Domine o novo sistema de importação brasileiro com este curso interativo e prático</p>
+      <div style="text-align: center; margin-top: 20px;">
+        <span class="badge badge-level">📊 Avançado</span>
+        <span class="badge badge-time">⏱️ 6 horas</span>
+      </div>
+    </section>
+
+    <div class="progress-bar">
+      <div class="progress-fill" style="width: 0%;" id="courseProgress"></div>
+    </div>
+
+    <div class="alert alert-info">
+      <div class="alert-icon">📚</div>
+      <div class="alert-content">
+        <h4>Bem-vindo ao Curso Procomex</h4>
+        <p>Este curso foi desenvolvido para ensinar o novo sistema de importação brasileira de forma prática e didática. Você aprenderá desde conceitos básicos até operações avançadas.</p>
+      </div>
+    </div>
+
+    <!-- MODULE 1 -->
+    <div class="module-box">
+      <div class="module-header-box" onclick="this.parentElement.classList.toggle('expanded')">
+        <div style="display: flex; align-items: center; flex: 1;">
+          <div class="module-icon">📋</div>
+          <div class="module-title-group">
+            <h3>Módulo 1: O que é Procomex?</h3>
+            <p style="color: #b0b0b0; margin: 5px 0;">Entenda o novo sistema de importação e suas razões</p>
+          </div>
+        </div>
+        <div class="expand-icon">▼</div>
+      </div>
+      <div class="module-content">
+        <div class="module-body">
+          <div class="alert alert-success">
+            <div class="alert-icon">✓</div>
+            <div class="alert-content">
+              <h4>O que você vai aprender neste módulo:</h4>
+              <ul>
+                <li>O significado e conceito do Procomex</li>
+                <li>Por que o sistema foi implementado</li>
+                <li>Diferenças com o sistema anterior</li>
+                <li>Benefícios práticos da modernização</li>
+                <li>Arquitetura do novo sistema</li>
+                <li>Principais casos de uso no dia a dia</li>
+                <li>Como interpretar relatórios fiscais</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="content-text">
+            <h4 style="color: #ffffff;">📖 Conceitos Fundamentais</h4>
+            <p>O <strong>Procomex</strong> (Programa de Conformidade Fiscal) é o novo sistema de importação do Brasil, desenvolvido para substituir o antigo Siscomex. Ele foi criado para aumentar a segurança, modernizar a infraestrutura tecnológica e reduzir fraudes cambiais.</p>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <h4>🎯 Objetivo Principal</h4>
+              <p>Modernizar o sistema de importação com tecnologia atual, segurança reforçada e integração com órgãos federais.</p>
+            </div>
+            <div class="card">
+              <h4>🔒 Segurança Aprimorada</h4>
+              <p>Reduz fraude cambial através de verificações mais rigorosas e rastreamento completo das operações.</p>
+            </div>
+            <div class="card">
+              <h4>⚡ Agilidade</h4>
+              <p>Processos automatizados reduzem tempo de despacho de 10-15 dias para 2-5 dias em média.</p>
+            </div>
+            <div class="card">
+              <h4>🔗 Integração</h4>
+              <p>Conecta com BACEN, Anvisa, Receita Federal e outros órgãos em tempo real, 24/7.</p>
+            </div>
+          </div>
+
+          <div class="content-text">
+            <h4 style="color: #ffffff;">📊 Comparação: Siscomex vs Procomex</h4>
+          </div>
+
+          <div class="table-responsive">
+            <table>
+              <thead>
+                <tr>
+                  <th>Aspecto</th>
+                  <th>Siscomex Antigo</th>
+                  <th>Procomex Novo</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Tecnologia</strong></td>
+                  <td>Legada (1990s)</td>
+                  <td>Nuvem (Cloud)</td>
+                </tr>
+                <tr>
+                  <td><strong>Tempo Despacho</strong></td>
+                  <td>10-15 dias</td>
+                  <td>2-5 dias</td>
+                </tr>
+                <tr>
+                  <td><strong>Acesso</strong></td>
+                  <td>VPN complexa</td>
+                  <td>Internet simples</td>
+                </tr>
+                <tr>
+                  <td><strong>Análise Risco</strong></td>
+                  <td>Manual e lenta</td>
+                  <td>IA e automática</td>
+                </tr>
+                <tr>
+                  <td><strong>Integração</strong></td>
+                  <td>80% automática</td>
+                  <td>100% integrada</td>
+                </tr>
+                <tr>
+                  <td><strong>Segurança</strong></td>
+                  <td>Padrão 2000</td>
+                  <td>Padrão 2026</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="alert alert-warning">
+            <div class="alert-icon">⚠️</div>
+            <div class="alert-content">
+              <h4>Importante: Transição em Progresso</h4>
+              <p>O Siscomex ainda é usado em paralelo. A transição completa para Procomex está prevista para 2027, mas muitas operações já usam Procomex em 2026.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 2 -->
+    <div class="module-box">
+      <div class="module-header-box" onclick="this.parentElement.classList.toggle('expanded')">
+        <div style="display: flex; align-items: center; flex: 1;">
+          <div class="module-icon">📝</div>
+          <div class="module-title-group">
+            <h3>Módulo 2: Estrutura e Fluxo do Procomex</h3>
+            <p style="color: #b0b0b0; margin: 5px 0;">Como funciona o processo de importação no novo sistema</p>
+          </div>
+        </div>
+        <div class="expand-icon">▼</div>
+      </div>
+      <div class="module-content">
+        <div class="module-body">
+          <div class="alert alert-info">
+            <div class="alert-icon">ℹ️</div>
+            <div class="alert-content">
+              <h4>Fluxo Completo de Importação no Procomex</h4>
+              <p>A importação segue um fluxo padronizado em 7 etapas principais, cada uma com validações específicas.</p>
+            </div>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-marker">1</div>
+              <div class="timeline-content">
+                <h4>Pré-notificação da Chegada</h4>
+                <p>Antes da carga chegar ao porto/aeroporto, registra-se a previsão de chegada no Procomex. Isso permite que o sistema prepare a análise.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker">2</div>
+              <div class="timeline-content">
+                <h4>Abertura da Declaração de Importação (DI)</h4>
+                <p>Preenchimento completo dos dados: importador, exportador, produto, NCM, valor, frete, seguro. O sistema valida automaticamente.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker">3</div>
+              <div class="timeline-content">
+                <h4>Cálculo Automático de Impostos</h4>
+                <p>O Procomex calcula: II (Imposto de Importação), ICMS (Imposto sobre Circulação), PIS, COFINS automaticamente baseado na NCM e valor.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker">4</div>
+              <div class="timeline-content">
+                <h4>Análise de Risco e Canais</h4>
+                <p>Sistema realiza verificação de risco, definindo: VERDE (liberação automática), AMARELO (análise documental) ou VERMELHO (inspeção física).</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker">5</div>
+              <div class="timeline-content">
+                <h4>Desembaraço Aduaneiro</h4>
+                <p>Conforme canal atribuído, há liberação automática ou análise manual. Documentos são verificados pelo aduaneiro.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker">6</div>
+              <div class="timeline-content">
+                <h4>Pagamento de Impostos</h4>
+                <p>Gera-se GNR (Guia de Recolhimento) com código de barras para pagamento em banco. Confirmação automática após detecção de pagamento.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker">7</div>
+              <div class="timeline-content">
+                <h4>Liberação Final e Entrega</h4>
+                <p>Após pagamento confirmado, DI é liberada. Carga pode ser entregue ao importador (normalmente 2 horas após confirmação).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="content-text">
+            <h4 style="color: #ffffff;">👥 Atores Envolvidos</h4>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <h4>🏢 Importador</h4>
+              <p>Empresa brasileira que compra mercadorias do exterior. Responsável pela DI e pagamento de impostos.</p>
+            </div>
+            <div class="card">
+              <h4>📋 Despachante Aduaneiro</h4>
+              <p>Profissional credenciado que preenche a DI no Procomex em nome do importador.</p>
+            </div>
+            <div class="card">
+              <h4>🚢 Agente de Carga</h4>
+              <p>Coordena recebimento, armazenagem, documentação e entrega da carga no porto/aeroporto.</p>
+            </div>
+            <div class="card">
+              <h4>🔍 Aduaneiro</h4>
+              <p>Servidor federal que analisa os canais amarelo/vermelho e autoriza desembaraço.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 3 -->
+    <div class="module-box">
+      <div class="module-header-box" onclick="this.parentElement.classList.toggle('expanded')">
+        <div style="display: flex; align-items: center; flex: 1;">
+          <div class="module-icon">📑</div>
+          <div class="module-title-group">
+            <h3>Módulo 3: Preenchimento Prático da DI</h3>
+            <p style="color: #b0b0b0; margin: 5px 0;">Guia passo a passo para abrir uma DI no Procomex</p>
+          </div>
+        </div>
+        <div class="expand-icon">▼</div>
+      </div>
+      <div class="module-content">
+        <div class="module-body">
+          <div class="alert alert-success">
+            <div class="alert-icon">✓</div>
+            <div class="alert-content">
+              <h4>O que você vai aprender neste módulo:</h4>
+              <ul>
+                <li>Documentos necessários antes de abrir DI</li>
+                <li>Acesso ao Procomex e login</li>
+                <li>Campos obrigatórios e opcionais</li>
+                <li>Validações automáticas do sistema</li>
+                <li>Como corrigir erros comuns</li>
+                <li>Melhores práticas de preenchimento</li>
+                <li>Erros críticos que bloqueiam a DI</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="content-text">
+            <h4 style="color: #ffffff;">✅ Checklist: Antes de Abrir a DI</h4>
+          </div>
+
+          <div class="alert alert-warning">
+            <div class="alert-icon">☑️</div>
+            <div class="alert-content">
+              <ul class="list-styled">
+                <li>Fatura comercial (Commercial Invoice) do exportador</li>
+                <li>Conhecimento de embarque (B/L para navio, AWB para avião)</li>
+                <li>Packing List com peso e quantidade</li>
+                <li>Comprovante de frete (Flight Invoice ou Shipping Invoice)</li>
+                <li>Nota de cobertura de seguro (se houver)</li>
+                <li>Certificados especiais (origem, análise, etc.) - se aplicável</li>
+                <li>CNPJ do importador atualizado na Receita Federal</li>
+                <li>Certificado digital (ICP-Brasil) da empresa</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="content-text">
+            <h4 style="color: #ffffff;">🌐 Como Acessar</h4>
+            <p style="background: #0f3460; padding: 15px; border-radius: 8px; font-family: monospace;">
+              Portal Procomex: https://procomex.receita.gov.br
+            </p>
+            <p style="margin-top: 15px;"><strong>Autenticação:</strong> Certificado digital (e-CNPJ ou e-CPF) da empresa.</p>
+          </div>
+
+          <div class="content-text">
+            <h4 style="color: #ffffff; margin-top: 30px;">📋 Campos Principais da DI</h4>
+          </div>
+
+          <div class="table-responsive">
+            <table>
+              <thead>
+                <tr>
+                  <th>Campo</th>
+                  <th>Tipo</th>
+                  <th>Exemplo</th>
+                  <th>Observação</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>CNPJ Importador</strong></td>
+                  <td>Obrigatório</td>
+                  <td>12.345.678/0001-90</td>
+                  <td>Deve estar ativo na RF</td>
+                </tr>
+                <tr>
+                  <td><strong>Número BL/AWB</strong></td>
+                  <td>Obrigatório</td>
+                  <td>SHIPX123456789</td>
+                  <td>Conhecimento de embarque</td>
+                </tr>
+                <tr>
+                  <td><strong>Data Desembarque</strong></td>
+                  <td>Obrigatório</td>
+                  <td>15/03/2026</td>
+                  <td>Deve ser futura ou próxima</td>
+                </tr>
+                <tr>
+                  <td><strong>NCM</strong></td>
+                  <td>Obrigatório</td>
+                  <td>2009.11.10</td>
+                  <td>8 dígitos, conferir na tabela</td>
+                </tr>
+                <tr>
+                  <td><strong>Descrição</strong></td>
+                  <td>Obrigatório</td>
+                  <td>Suco laranja concentrado</td>
+                  <td>Detalhada, em português</td>
+                </tr>
+                <tr>
+                  <td><strong>Quantidade</strong></td>
+                  <td>Obrigatório</td>
+                  <td>20000</td>
+                  <td>Unidade conforme NCM</td>
+                </tr>
+                <tr>
+                  <td><strong>Valor CIF USD</strong></td>
+                  <td>Obrigatório</td>
+                  <td>100000.00</td>
+                  <td>Mercadoria + frete + seguro</td>
+                </tr>
+                <tr>
+                  <td><strong>Peso Bruto</strong></td>
+                  <td>Obrigatório</td>
+                  <td>21000</td>
+                  <td>Em kg</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="content-text">
+            <h4 style="color: #ffffff; margin-top: 30px;">⚠️ Erros Comuns e Soluções</h4>
+          </div>
+
+          <div class="grid-2">
+            <div class="alert alert-danger">
+              <div class="alert-icon">❌</div>
+              <div class="alert-content">
+                <h4>Erro: "NCM Inválido"</h4>
+                <p><strong>Causa:</strong> Código NCM não existe ou está com dígito errado.</p>
+                <p><strong>Solução:</strong> Consultar tabela oficial NCM no site da Receita ou usar buscador.</p>
+              </div>
+            </div>
+
+            <div class="alert alert-danger">
+              <div class="alert-icon">❌</div>
+              <div class="alert-content">
+                <h4>Erro: "BL Duplicado"</h4>
+                <p><strong>Causa:</strong> Esse B/L já possui outra DI aberta.</p>
+                <p><strong>Solução:</strong> Verificar se há DI anterior. Se sim, usar outro número ou dividir em volumes.</p>
+              </div>
+            </div>
+
+            <div class="alert alert-danger">
+              <div class="alert-icon">❌</div>
+              <div class="alert-content">
+                <h4>Erro: "Valor muito baixo"</h4>
+                <p><strong>Causa:</strong> Valor unitário parece irreal para o produto (subenumeração).</p>
+                <p><strong>Solução:</strong> Aumentar valor ou fornecer documentação que justifique.</p>
+              </div>
+            </div>
+
+            <div class="alert alert-danger">
+              <div class="alert-icon">❌</div>
+              <div class="alert-content">
+                <h4>Erro: "Empresa com restrições"</h4>
+                <p><strong>Causa:</strong> Importador tem débitos ou restrições na Receita.</p>
+                <p><strong>Solução:</strong> Resolver débitos/restrições antes. Contatar despachante ou Receita.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 4 -->
+    <div class="module-box">
+      <div class="module-header-box" onclick="this.parentElement.classList.toggle('expanded')">
+        <div style="display: flex; align-items: center; flex: 1;">
+          <div class="module-icon">💰</div>
+          <div class="module-title-group">
+            <h3>Módulo 4: Cálculo de Impostos no Procomex</h3>
+            <p style="color: #b0b0b0; margin: 5px 0;">Como o sistema calcula I.I, ICMS, PIS e COFINS</p>
+          </div>
+        </div>
+        <div class="expand-icon">▼</div>
+      </div>
+      <div class="module-content">
+        <div class="module-body">
+          <div class="alert alert-info">
+            <div class="alert-icon">💡</div>
+            <div class="alert-content">
+              <h4>Neste módulo você aprenderá:</h4>
+              <ul>
+                <li>Como o Procomex calcula cada imposto</li>
+                <li>Ordem de aplicação dos impostos</li>
+                <li>Exemplo prático completo com valores</li>
+                <li>Interpretar o relatório fiscal</li>
+                <li>Quando há redução ou isenção</li>
+                <li>Como aplicar reduções/isenções na prática</li>
+                <li>Boas práticas para conferência de alíquotas</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="content-text">
+            <h4 style="color: #ffffff;">📊 Estrutura de Cálculo</h4>
+            <p>O Procomex segue esta sequência para calcular os impostos totais:</p>
+          </div>
+
+          <ol class="list-styled">
+            <li><strong>Base CIF:</strong> Valor da mercadoria + Frete + Seguro (em reais)</li>
+            <li><strong>Imposto de Importação (II):</strong> Base CIF × Alíquota II</li>
+            <li><strong>Base após II:</strong> Base CIF + II</li>
+            <li><strong>ICMS:</strong> (Base CIF + II) × Alíquota ICMS</li>
+            <li><strong>PIS:</strong> (Base CIF + II) × Alíquota PIS</li>
+            <li><strong>COFINS:</strong> (Base CIF + II) × Alíquota COFINS</li>
+            <li><strong>Total Impostos:</strong> II + ICMS + PIS + COFINS</li>
+          </ol>
+
+          <div class="alert alert-success">
+            <div class="alert-icon">✓</div>
+            <div class="alert-content">
+              <h4>Exemplo Prático - Importação de Eletrônicos</h4>
+              <p style="margin-top: 15px;"><strong>Produto:</strong> 50 unidades de Smartphone (NCM: 8517.62.19)</p>
+              <p><strong>Valor FOB:</strong> USD 25.000 (USD 500 unitário)</p>
+              <p><strong>Frete:</strong> USD 1.500</p>
+              <p><strong>Seguro:</strong> USD 500</p>
+              <p><strong>Total CIF USD:</strong> USD 27.000</p>
+              <p><strong>Taxa cambial:</strong> 1 USD = R$ 5,20</p>
+
+              <p style="margin-top: 15px; color: #2ecc71;"><strong>Cálculo Passo a Passo:</strong></p>
+              <ul class="list-styled">
+                <li><strong>Base CIF BRL:</strong> USD 27.000 × 5,20 = R$ 140.400</li>
+                <li><strong>II (20%):</strong> R$ 140.400 × 0,20 = R$ 28.080</li>
+                <li><strong>Base p/ ICMS:</strong> R$ 140.400 + R$ 28.080 = R$ 168.480</li>
+                <li><strong>ICMS (18%):</strong> R$ 168.480 × 0,18 = R$ 30.326,40</li>
+                <li><strong>PIS (1,65%):</strong> R$ 168.480 × 0,0165 = R$ 2.779,92</li>
+                <li><strong>COFINS (7,6%):</strong> R$ 168.480 × 0,076 = R$ 12.804,48</li>
+              </ul>
+
+              <p style="margin-top: 15px; background: #27ae60; padding: 15px; border-radius: 8px; color: #ffffff;">
+                <strong>💰 TOTAL IMPOSTOS A PAGAR:</strong> R$ 28.080 + R$ 30.326,40 + R$ 2.779,92 + R$ 12.804,48 = <span style="font-size: 1.3rem; font-weight: bold;">R$ 73.990,80</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="content-text">
+            <h4 style="color: #ffffff; margin-top: 30px;">🎬 Exemplo 2 - Importação de Alimentos</h4>
+            <p><strong>Produto:</strong> 5 toneladas de Pó de Café (NCM: 0901.11.10)</p>
+            <p><strong>Valor FOB:</strong> USD 5.000</p>
+            <p><strong>Frete:</strong> USD 500</p>
+            <p><strong>Seguro:</strong> USD 200</p>
+
+            <p style="background: #0f3460; padding: 20px; border-radius: 8px; margin-top: 15px;">
+              <strong style="color: #2ecc71;">Cálculo (alíquotas de café):</strong><br>
+              Base CIF: USD 5.700 × 5,20 = R$ 29.640<br>
+              II (10%): R$ 2.964<br>
+              ICMS (18%): (R$ 29.640 + R$ 2.964) × 18% = R$ 5.829<br>
+              PIS e COFINS (reduzidas para alimentos): ~R$ 1.500<br>
+              <span style="color: #ff6b7a; font-size: 1.1rem; font-weight: bold;">TOTAL: ~R$ 10.293</span>
+            </p>
+          </div>
+
+          <div class="alert alert-warning">
+            <div class="alert-icon">⚠️</div>
+            <div class="alert-content">
+              <h4>Informações Importantes</h4>
+              <ul class="list-styled">
+                <li>Algumas mercadorias têm II reduzida ou isenta (ex: matérias-primas, alimentos)</li>
+                <li>Produtos com restrição especial passam por órgãos como Anvisa, INMETRO, etc</li>
+                <li>Alguns países têm acordos preferenciais (Mercosul, bilateral) com alíquotas reduzidas</li>
+                <li>O Procomex consulta a origem do produto automaticamente</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 5 -->
+    <div class="module-box">
+      <div class="module-header-box" onclick="this.parentElement.classList.toggle('expanded')">
+        <div style="display: flex; align-items: center; flex: 1;">
+          <div class="module-icon">🟢</div>
+          <div class="module-title-group">
+            <h3>Módulo 5: Canais de Conferência (Verde/Amarelo/Vermelho)</h3>
+            <p style="color: #b0b0b0; margin: 5px 0;">Como o sistema decide qual tipo de análise fazer</p>
+          </div>
+        </div>
+        <div class="expand-icon">▼</div>
+      </div>
+      <div class="module-content">
+        <div class="module-body">
+          <div class="alert alert-info">
+            <div class="alert-icon">🎯</div>
+            <div class="alert-content">
+              <h4>Os Três Canais de Risco</h4>
+              <p>Após submeter a DI, o Procomex automaticamente categoriza em um dos 3 canais baseado em análise de risco:</p>
+            </div>
+          </div>
+
+          <div class="grid-2" style="margin-top: 30px;">
+            <div style="background: rgba(39, 174, 96, 0.15); padding: 25px; border-radius: 8px; border-left: 5px solid #27ae60;">
+              <h3 style="color: #2ecc71; margin-top: 0;">🟢 CANAL VERDE</h3>
+              <h4 style="color: #ffffff;">Liberação Automática</h4>
+              <p style="color: #e0e0e0;"><strong>Taxa:</strong> ~30% das importações</p>
+              
+              <div style="background: #16213e; padding: 15px; border-radius: 6px; margin: 15px 0;">
+                <p style="margin: 0; color: #b0b0b0;"><strong>O que significa:</strong> Sistema analisou e liberou automaticamente. Nenhuma conferência necessária.</p>
+              </div>
+
+              <p style="color: #b0b0b0;"><strong>Ações necessárias:</strong></p>
+              <ul style="color: #b0b0b0; padding-left: 20px;">
+                <li>Nenhuma ação especial</li>
+                <li>Carga segue diretamente para entrega</li>
+                <li>Processo é automático</li>
+              </ul>
+
+              <p style="color: #b0b0b0; margin-top: 15px; font-size: 0.9rem;"><strong>Tempo:</strong> Aprovação em minutos. Carga liberada em até 2 horas.</p>
+            </div>
+
+            <div style="background: rgba(243, 156, 18, 0.15); padding: 25px; border-radius: 8px; border-left: 5px solid #f39c12;">
+              <h3 style="color: #f1c40f; margin-top: 0;">🟡 CANAL AMARELO</h3>
+              <h4 style="color: #ffffff;">Análise Documental</h4>
+              <p style="color: #e0e0e0;"><strong>Taxa:</strong> ~60% das importações</p>
+              
+              <div style="background: #16213e; padding: 15px; border-radius: 6px; margin: 15px 0;">
+                <p style="margin: 0; color: #b0b0b0;"><strong>O que significa:</strong> Aduaneiro vai revisar documentos (Invoice, BL, Packing) e pode pedir esclarecimentos ou maior informação.</p>
+              </div>
+
+              <p style="color: #b0b0b0;"><strong>Ações necessárias:</strong></p>
+              <ul style="color: #b0b0b0; padding-left: 20px;">
+                <li>Responder perguntas do aduaneiro</li>
+                <li>Fornecer documentação adicional se solicitado</li>
+                <li>Prazorespos: até 5 dias úteis</li>
+              </ul>
+
+              <p style="color: #b0b0b0; margin-top: 15px; font-size: 0.9rem;"><strong>Tempo:</strong> 3-10 dias (depende resposta).</p>
+            </div>
+
+            <div style="background: rgba(231, 76, 60, 0.15); padding: 25px; border-radius: 8px; border-left: 5px solid #e74c3c;">
+              <h3 style="color: #e74c3c; margin-top: 0;">🔴 CANAL VERMELHO</h3>
+              <h4 style="color: #ffffff;">Conferência Física</h4>
+              <p style="color: #e0e0e0;"><strong>Taxa:</strong> ~10% das importações</p>
+              
+              <div style="background: #16213e; padding: 15px; border-radius: 6px; margin: 15px 0;">
+                <p style="margin: 0; color: #b0b0b0;"><strong>O que significa:</strong> Aduaneiro quer abrir e conferir fisicamente volumes da carga. Inspeção no porto ou aeroporto.</p>
+              </div>
+
+              <p style="color: #b0b0b0;"><strong>Ações necessárias:</strong></p>
+              <ul style="color: #b0b0b0; padding-left: 20px;">
+                <li>Comparecer com despachante</li>
+                <li>Providenciar abertura de volumes</li>
+                <li>Responder às perguntas do fiscal</li>
+              </ul>
+
+              <p style="color: #b0b0b0; margin-top: 15px; font-size: 0.9rem;"><strong>Tempo:</strong> 5-15 dias (depende conferência).</p>
+            </div>
+          </div>
+
+          <div class="content-text" style="margin-top: 40px;">
+            <h4 style="color: #ffffff;">ℹ️ O que Dispara Cada Canal?</h4>
+          </div>
+
+          <div class="table-responsive">
+            <table>
+              <thead>
+                <tr>
+                  <th>Critério</th>
+                  <th>Verde</th>
+                  <th>Amarelo</th>
+                  <th>Vermelho</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Risco Geral</strong></td>
+                  <td>✓ Baixo</td>
+                  <td>⚠️ Médio</td>
+                  <td>❌ Alto</td>
+                </tr>
+                <tr>
+                  <td><strong>Empresa Novo</strong></td>
+                  <td>-</td>
+                  <td>✓ Sim</td>
+                  <td>-</td>
+                </tr>
+                <tr>
+                  <td><strong>1ª Importação Prod</strong></td>
+                  <td>-</td>
+                  <td>✓ Sim</td>
+                  <td>-</td>
+                </tr>
+                <tr>
+                  <td><strong>Valor Alto</strong></td>
+                  <td>-</td>
+                  <td>✓ Sim</td>
+                  <td>✓ Sim</td>
+                </tr>
+                <tr>
+                  <td><strong>Produto Sensível</strong></td>
+                  <td>-</td>
+                  <td>-</td>
+                  <td>✓ Sim</td>
+                </tr>
+                <tr>
+                  <td><strong>País Alto Risco</strong></td>
+                  <td>-</td>
+                  <td>✓ Sim</td>
+                  <td>✓ Sim</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 6 -->
+    <div class="module-box">
+      <div class="module-header-box" onclick="this.parentElement.classList.toggle('expanded')">
+        <div style="display: flex; align-items: center; flex: 1;">
+          <div class="module-icon">💳</div>
+          <div class="module-title-group">
+            <h3>Módulo 6: Pagamento de Impostos e Liberação</h3>
+            <p style="color: #b0b0b0; margin: 5px 0;">Como fazer o pagamento e receber a liberação final</p>
+          </div>
+        </div>
+        <div class="expand-icon">▼</div>
+      </div>
+      <div class="module-content">
+        <div class="module-body">
+          <div class="alert alert-success">
+            <div class="alert-icon">✓</div>
+            <div class="alert-content">
+              <h4>Neste módulo você aprenderá:</h4>
+              <ul>
+                <li>Como gerar a GNR (Guia de Recolhimento)</li>
+                <li>Opções de pagamento</li>
+                <li>Como pagar em banco</li>
+                <li>Confirmar pagamento no Procomex</li>
+                <li>Rastrear o status de liberação</li>
+                <li>Tratamento de pagamentos com divergência</li>
+                <li>Prazo médio de processamento bancário</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="content-text">
+            <h4 style="color: #ffffff;">📋 Etapas do Processo de Pagamento</h4>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-marker">1</div>
+              <div class="timeline-content">
+                <h4>Acessar Portal Procomex</h4>
+                <p>Login com certificado digital na DI já desembaraçada (passou por todos os canais necessários).</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker">2</div>
+              <div class="timeline-content">
+                <h4>Localizar Opção "Gerar GNR"</h4>
+                <p>Na DI específica, clicar no botão "Gerar GNR" ou "Generate Guia".</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker">3</div>
+              <div class="timeline-content">
+                <h4>Download do Código de Barras</h4>
+                <p>Sistema gera PDF com código de barras e valores a pagar. Salvar e imprimir (se pagar presencialmente).</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker">4</div>
+              <div class="timeline-content">
+                <h4>Escolher Forma de Pagamento</h4>
+                <p>Opções:<br>• Presencial: Caixa de qualquer banco<br>• Online: Internet banking<br>• Débito: Automático da conta</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker">5</div>
+              <div class="timeline-content">
+                <h4>Efetuar Pagamento</h4>
+                <p>Pagar o código de barras com o valor total dos impostos. Salvar comprovante.</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker">6</div>
+              <div class="timeline-content">
+                <h4>Confirmar Pagamento no Procomex</h4>
+                <p>Voltar ao Procomex e clicar "Confirmar Pagamento" ou "Payment Confirmation".</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker">7</div>
+              <div class="timeline-content">
+                <h4>Aguardar Processamento Banco</h4>
+                <p>Banco processa o pagamento (normalmente até 2 horas em dias úteis).</p>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-marker">8</div>
+              <div class="timeline-content">
+                <h4>Liberação Automática da DI</h4>
+                <p>Assim que banco confirma pagamento, Procomex libera a DI automaticamente. Carga pode ser entregue!</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="alert alert-warning">
+            <div class="alert-icon">⚠️</div>
+            <div class="alert-content">
+              <h4>Dica: Status de Pagamento</h4>
+              <p>Você pode rastrear o status de pagamento no Procomex. Se não aparecer como "Pago" até 24 horas após o pagamento, contate o despachante ou seu banco.</p>
+            </div>
+          </div>
+
+          <div class="content-text">
+            <h4 style="color: #ffffff; margin-top: 30px;">✅ Checklist após Pagamento</h4>
+          </div>
+
+          <div style="background: #16213e; padding: 20px; border-radius: 8px; border-left: 3px solid #27ae60;">
+            <ul class="list-styled">
+              <li>☑️ Comprovante de pagamento salvo e guardado</li>
+              <li>☑️ Procomex mostra "Pago" e "Liberado"</li>
+              <li>☑️ Entrado em contato com Agente de Carga para liberar carga</li>
+              <li>☑️ Armazenagem no porto/aeroporto parada (se aplicável)</li>
+              <li>☑️ Transporte agendado para entrega</li>
+              <li>☑️ Recebimento da mercadoria confirmado</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 7 -->
+    <div class="module-box">
+      <div class="module-header-box" onclick="this.parentElement.classList.toggle('expanded')">
+        <div style="display: flex; align-items: center; flex: 1;">
+          <div class="module-icon">📦</div>
+          <div class="module-title-group">
+            <h3>Módulo 7: Documentação Necessária</h3>
+            <p style="color: #b0b0b0; margin: 5px 0;">Todos os documentos obrigatórios para importação</p>
+          </div>
+        </div>
+        <div class="expand-icon">▼</div>
+      </div>
+      <div class="module-content">
+        <div class="module-body">
+          <div class="alert alert-info">
+            <div class="alert-icon">📋</div>
+            <div class="alert-content">
+              <h4>Documentação por Tipo de Operação</h4>
+              <p>Diferentes tipos de importação requerem diferentes documentos. Veja a lista completa aqui.</p>
+            </div>
+          </div>
+
+          <div class="content-text">
+            <h4 style="color: #ffffff;">📄 Documentos Obrigatórios Sempre</h4>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <h4>🧾 Fatura Comercial (Commercial Invoice)</h4>
+              <p>Do exportador com descrição, quantidade, valor unitário e total, dados do exportador/importador.</p>
+            </div>
+            <div class="card">
+              <h4>🚢 Conhecimento de Embarque (B/L)</h4>
+              <p>Ou Airway Bill (AWB) para aéreo. Número único que identifica o embarque.</p>
+            </div>
+            <div class="card">
+              <h4>📦 Packing List</h4>
+              <p>Detalhamento de embalagem, peso, dimensões de cada volume/palete.</p>
+            </div>
+            <div class="card">
+              <h4>💳 Comprovante de Frete</h4>
+              <p>Invoice da transportadora ou agente  mostrando valor de frete.</p>
+            </div>
+          </div>
+
+          <div class="content-text">
+            <h4 style="color: #ffffff; margin-top: 30px;">🔒 Documentos por Tipo de Produto</h4>
+          </div>
+
+          <div class="table-responsive">
+            <table>
+              <thead>
+                <tr>
+                  <th>Tipo de Produto</th>
+                  <th>Documentos Adicionais</th>
+                  <th>Órgão Responsável</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Alimentos/Bebidas</strong></td>
+                  <td>Análise laboratorial, Certificado de Origem, Fitossanitário</td>
+                  <td>ANVISA / MAPA</td>
+                </tr>
+                <tr>
+                  <td><strong>Medicamentos</strong></td>
+                  <td>Registro na ANVISA, Autorização de Importação</td>
+                  <td>ANVISA</td>
+                </tr>
+                <tr>
+                  <td><strong>Equipamentos Eletrônicos</strong></td>
+                  <td>Certificado INMETRO (se obrigatório), Certificado FCC/CE</td>
+                  <td>INMETRO / Fabricante</td>
+                </tr>
+                <tr>
+                  <td><strong>Cosméticos</strong></td>
+                  <td>Registro na ANVISA, Certificado de Origem</td>
+                  <td>ANVISA</td>
+                </tr>
+                <tr>
+                  <td><strong>Têxteis/Roupas</strong></td>
+                  <td>Certificado de Origem (MERCOSUL se origem preferencial)</td>
+                  <td>Câmara de Comércio</td>
+                </tr>
+                <tr>
+                  <td><strong>Veículos/Autopeças</strong></td>
+                  <td>DENATRAN, Certificado INMETRO, Comprovante de origem fábrica</td>
+                  <td>DENATRAN / INMETRO</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="alert alert-warning">
+            <div class="alert-icon">⚠️</div>
+            <div class="alert-content">
+              <h4>Importante: Certifique-se Antecipadamente</h4>
+              <p>Sempre verificar com seu despachante ou órgãos específicos ANTES de fazer o pedido ao exterior, pois alguns produtos requerem licenças prévias que podem levar tempo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 8 -->
+    <div class="module-box">
+      <div class="module-header-box" onclick="this.parentElement.classList.toggle('expanded')">
+        <div style="display: flex; align-items: center; flex: 1;">
+          <div class="module-icon">⚡</div>
+          <div class="module-title-group">
+            <h3>Módulo 8: Integração com Órgãos Anuentes</h3>
+            <p style="color: #b0b0b0; margin: 5px 0;">Como o Procomex conversa com BACEN, Anvisa, INMETRO, etc</p>
+          </div>
+        </div>
+        <div class="expand-icon">▼</div>
+      </div>
+      <div class="module-content">
+        <div class="module-body">
+          <div class="alert alert-info">
+            <div class="alert-icon">🔗</div>
+            <div class="alert-content">
+              <h4>Órgãos Anuentes Integrados</h4>
+              <p>O Procomex conversa automaticamente com vários órgãos federais para validações específicas por tipo de produto.</p>
+            </div>
+          </div>
+
+          <div class="content-text">
+            <h4 style="color: #ffffff;">🏛️ Principais Órgãos Integrados</h4>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <h4>📊 BACEN (Banco Central)</h4>
+              <p>Valida cambial: remessas em moeda estrangeira, taxa de câmbio, conformidade cambial da operação.</p>
+            </div>
+            <div class="card">
+              <h4>🏥 ANVISA (Agência Nac. Vigilância Sanitária)</h4>
+              <p>Alimentos, medicamentos, cosméticos: análise, registro, autorização de importação.</p>
+            </div>
+            <div class="card">
+              <h4>🌾 MAPA (Min. Agric. Pecuária)</h4>
+              <p>Alimentos de origem vegetal/animal: certificado fitossanitário, inspeção veterinária.</p>
+            </div>
+            <div class="card">
+              <h4>⚙️ INMETRO (Inst. Nac. Metrologia)</h4>
+              <p>Equipamentos: conformidade técnica, segurança, padrões brasileiros.</p>
+            </div>
+            <div class="card">
+              <h4>🚗 DENATRAN (Dep. Nac. Trânsito)</h4>
+              <p>Veículos: nacionalização, autorização, conformidade com normas.</p>
+            </div>
+            <div class="card">
+              <h4>🚀 Agência Espacial / DEPARA</h4>
+              <p>Produtos de duplo uso, sensores, tecnologias restritas: parecer de segurança.</p>
+            </div>
+          </div>
+
+          <div class="content-text">
+            <h4 style="color: #ffffff; margin-top: 30px;">🔄 Como Funciona a Integração?</h4>
+          </div>
+
+          <div style="background: #0f3460; padding: 20px; border-radius: 8px; margin: 20px 0;">
+            <p style="margin: 10px 0;"><strong style="color: #e94560;">1. Você preenche a DI</strong> no Procomex com NCM do produto.</p>
+            <p style="margin: 10px 0;"><strong style="color: #e94560;">2. Procomex identifica</strong> se o produto requer análise de órgão específico (ex: NCM 0901 = MAPA).</p>
+            <p style="margin: 10px 0;"><strong style="color: #e94560;">3. Sistema envia automaticamente</strong> os metadados para o órgão (ex: dados do produto ao MAPA).</p>
+            <p style="margin: 10px 0;"><strong style="color: #e94560;">4. Órgão faz análise</strong> (normalmente até 2-3 dias) e retorna parecer ao Procomex.</p>
+            <p style="margin: 10px 0;"><strong style="color: #e94560;">5. Procomex atualiza status</strong> na DI como "Aprovado pelo órgão X" ou "Aguardando documentação".</p>
+            <p style="margin: 10px 0;"><strong style="color: #e94560;">6. Se aprovado</strong> por todos órgãos, a DI segue para análise de risco (verde/amarelo/vermelho).</p>
+          </div>
+
+          <div class="alert alert-success">
+            <div class="alert-icon">✓</div>
+            <div class="alert-content">
+              <h4>Benefício da Integração</h4>
+              <p>Você não precisa contatar os órgãos individualmente! O Procomex faz tudo automaticamente. Basta fornecer os documentos necessários e esperar as validações.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 9: FINAL CTA -->
+    <div style="background: #0f3460; padding: 40px; border-radius: 10px; text-align: center; margin: 40px 0;">
+      <h2 style="color: #ffffff; margin-bottom: 20px;">🎓 Você Completou o Curso Procomex!</h2>
+      <p style="color: #b0b0b0; margin-bottom: 30px; font-size: 1.1rem;">Parabéns por investir em seu conhecimento sobre o sistema de importação brasileiro!</p>
+      
+      <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+        <a href="tutoriais.html" class="btn btn-primary">← Voltar aos Tutoriais</a>
+        <a href="cartilha-importacao.html" class="btn btn-primary">→ Ir para Cartilha</a>
+        <a href="tutorial-due.html" class="btn btn-primary">Tutorial DUE</a>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-content">
+    <h3>Hai Logistics - Campus Educacional</h3>
+    <p>Movendo seu Sucesso em Logística Internacional</p>
+    
+    <div class="footer-links">
+      <a href="../index.html">Início</a>
+      <a href="tutoriais.html">Tutoriais</a>
+      <a href="cartilha-importacao.html">Cartilha</a>
+      <a href="curso-procomex.html">Procomex</a>
+      <a href="https://www.hailogistics.com.br" target="_blank">Site Oficial</a>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Hai Logistics. Todos os direitos reservados.</p>
+      <p>Desenvolvido com ❤️ para seu sucesso operacional</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Acordeons
+  document.querySelectorAll('.module-header-box').forEach(header => {
+    header.addEventListener('click', function() {
+      const parent = this.parentElement;
+      parent.classList.toggle('expanded');
+      updateProgress();
+    });
+  });
+
+  function updateProgress() {
+    const total = document.querySelectorAll('.module-box').length;
+    const expanded = document.querySelectorAll('.module-box.expanded').length;
+    const percentage = Math.min(100, (expanded / total) * 100);
+    document.getElementById('courseProgress').style.width = percentage + '%';
+  }
+
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelector('.module-box').classList.add('expanded');
+    updateProgress();
+  });
+</script>

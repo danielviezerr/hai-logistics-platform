@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tutorial Complete: DUE - Declaração Única de Exportação">
+  <title>Tutorial - DUE - Declaração Única de Exportação</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23003366' width='100' height='100'/><text x='50' y='65' font-size='60' font-weight='bold' fill='%23FF8C00' text-anchor='middle'>H</text></svg>">
+</head>
+<body>
+  
+  <header>
+    <div class="header-container">
+      <a href="../index.html" class="logo">
+        <div class="logo-text">
+          <strong>Hai Logistics</strong>
+          <small>Campus Educacional</small>
+        </div>
+      </a>
+      <nav>
+        <a href="../index.html">🏠 Início</a>
+        <a href="tutoriais.html">📖 Tutoriais</a>
+        <a href="cartilha-importacao.html">📚 Cartilha</a>
+        <a href="curso-procomex.html">🎓 Curso Procomex</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>📋 DUE - Declaração Única de Exportação</h1>
+      <p>Guia Completo: Como criar, acompanhar e gerenciar sua DUE no SISCOMEX</p>
+      <div style="margin-top: 20px;">
+        <span class="status-badge status-departed">NÍVEL: INTERMEDIÁRIO</span>
+        <span class="status-badge" style="background: linear-gradient(135deg, rgba(34, 197, 94, 0.2) 0%, rgba(34, 197, 94, 0.1) 100%); color: #86EFAC; border-left-color: #22C55E; margin-left: 10px;">TEMPO: 20 min</span>
+      </div>
+    </section>
+
+    <div class="container">
+
+      <!-- 1. O QUE É -->
+      <section style="margin: 50px 0;">
+        <div class="module animate-on-scroll">
+          <div class="module-header">
+            <div class="module-number">1</div>
+            <div class="module-title">
+              <h2>O que é uma DUE?</h2>
+              <p>Definição e importância para exportações</p>
+            </div>
+          </div>
+          <div style="padding-left: 80px;">
+            <p><strong>DUE = Declaração Única de Exportação</strong> é o documento eletrônico que formaliza a intenção de exportar mercadorias. É obrigatório para toda exportação brasileira.</p>
+            
+            <div class="alert alert-info" style="margin-top: 20px;">
+              <div class="alert-icon">📌</div>
+              <div class="alert-content">
+                <h4>Informações Chave</h4>
+                <p><strong>O que é:</strong> Formulário eletrônico no SISCOMEX<br>
+                <strong>Quando criar:</strong> Antes do embarque<br>
+                <strong>Quem cria:</strong> Exportador ou agente de carga<br>
+                <strong>Validade:</strong> 60 dias</p>
+              </div>
+            </div>
+
+            <h4 style="color: var(--white); margin-top: 20px;">Diferenças Importantes:</h4>
+            <ul style="padding-left: 20px; line-height: 2;">
+              <li><strong>Booking:</strong> Reserva com a transportadora</li>
+              <li><strong>DUE:</strong> Declaração junto à Receita Federal</li>
+              <li><strong>BL (Conhecimento):</strong> Comprovação de embarque ao navio</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. PARA QUE SERVE -->
+      <section style="margin: 50px 0;">
+        <div class="module animate-on-scroll">
+          <div class="module-header">
+            <div class="module-number">2</div>
+            <div class="module-title">
+              <h2>Para que Serve uma DUE?</h2>
+              <p>Aplicações práticas e obrigatoriedades</p>
+            </div>
+          </div>
+          <div style="padding-left: 80px;">
+            <ul style="margin: 15px 0; padding-left: 25px; line-height: 2;">
+              <li><strong>Formalizar exportação:</strong> Comunicar à Receita Federal que vai exportar</li>
+              <li><strong>Desembaraço aduaneiro:</strong> Necessária para liberação das mercadorias</li>
+              <li><strong>Rastreamento:</strong> Monitora a carga desde saída do Brasil até destino</li>
+              <li><strong>Estatísticas:</strong> Gera dados para comércio exterior</li>
+              <li><strong>Compliance:</strong> Prova de regularidade para auditorias</li>
+              <li><strong>Reembolso de impostos:</strong> Base para obtenção de benefícios fiscais</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. QUEM UTILIZA -->
+      <section style="margin: 50px 0;">
+        <div class="module animate-on-scroll">
+          <div class="module-header">
+            <div class="module-number">3</div>
+            <div class="module-title">
+              <h2>Quem Cria e Acompanha a DUE?</h2>
+              <p>Papéis e responsabilidades</p>
+            </div>
+          </div>
+          <div style="padding-left: 80px;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
+              <div style="background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(59, 130, 246, 0.05) 100%); padding: 20px; border-radius: 8px; border-left: 4px solid #3B82F6;">
+                <h4 style="color: var(--white); margin-bottom: 10px;">🏢 Departamento de Exportação</h4>
+                <p style="font-size: 0.95rem;">Responsável por criar a DUE com dados corretos da mercadoria e cliente.</p>
+              </div>
+
+              <div style="background: linear-gradient(135deg, rgba(34, 197, 94, 0.1) 0%, rgba(34, 197, 94, 0.05) 100%); padding: 20px; border-radius: 8px; border-left: 4px solid #22C55E;">
+                <h4 style="color: var(--white); margin-bottom: 10px;">📊 Agente de Carga</h4>
+                <p style="font-size: 0.95rem;">Facilita a DUE e interage com Receita Federal e transportadora.</p>
+              </div>
+
+              <div style="background: linear-gradient(135deg, rgba(245, 158, 11, 0.1) 0%, rgba(245, 158, 11, 0.05) 100%); padding: 20px; border-radius: 8px; border-left: 4px solid #F59E0B;">
+                <h4 style="color: var(--white); margin-bottom: 10px;">💼 Gerente Commercial</h4>
+                <p style="font-size: 0.95rem;">Acompanha status e informa cliente sobre progresso da exportação.</p>
+              </div>
+
+              <div style="background: linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, rgba(139, 92, 246, 0.05) 100%); padding: 20px; border-radius: 8px; border-left: 4px solid #8B5CF6;">
+                <h4 style="color: var(--white); margin-bottom: 10px;">🔍 Receita Federal</h4>
+                <p style="font-size: 0.95rem;">Analisa e aprova a DUE. Pode fazer conferência documental ou física.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. OS STATUS DA DUE -->
+      <section style="margin: 50px 0;">
+        <h2 style="text-align: center; margin-bottom: 40px;">Status da DUE Explicados</h2>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-bottom: 40px;">
+
+          <div style="background: linear-gradient(135deg, rgba(65, 105, 225, 0.2) 0%, rgba(65, 105, 225, 0.1) 100%); padding: 25px; border-radius: 10px; border-left: 5px solid #4169E1;">
+            <h3 style="color: var(--white); margin-bottom: 15px; font-size: 1.2rem;">📝 REGISTRADA</h3>
+            <p style="margin: 10px 0; font-size: 0.95rem;"><strong>O que é:</strong> DUE foi criada e está no SISCOMEX aguardando análise.</p>
+            <p style="margin: 10px 0; font-size: 0.95rem;"><strong>Ação:</strong> Nenhuma até agora. Aguarde análise.</p>
+          </div>
+
+          <div style="background: linear-gradient(135deg, rgba(255, 165, 0, 0.2) 0%, rgba(255, 165, 0, 0.1) 100%); padding: 25px; border-radius: 10px; border-left: 5px solid #FFA500;">
+            <h3 style="color: var(--white); margin-bottom: 15px; font-size: 1.2rem;">✅ LICENCIADA</h3>
+            <p style="margin: 10px 0; font-size: 0.95rem;"><strong>O que é:</strong> Receita Federal aprovou. Pode embarcar!</p>
+            <p style="margin: 10px 0; font-size: 0.95rem;"><strong>Ação:</strong> Embarque a carga se ainda não fez.</p>
+          </div>
+
+          <div style="background: linear-gradient(135deg, rgba(34, 197, 94, 0.2) 0%, rgba(34, 197, 94, 0.1) 100%); padding: 25px; border-radius: 10px; border-left: 5px solid #22C55E;">
+            <h3 style="color: var(--white); margin-bottom: 15px; font-size: 1.2rem;">📦 DESEMBARAÇADA</h3>
+            <p style="margin: 10px 0; font-size: 0.95rem;"><strong>O que é:</strong> Mercadoria saiu fisicamente do Brasil.</p>
+            <p style="margin: 10px 0; font-size: 0.95rem;"><strong>Ação:</strong> Gerar BL e faturar cliente</p>
+          </div>
+
+          <div style="background: linear-gradient(135deg, rgba(239, 68, 68, 0.2) 0%, rgba(239, 68, 68, 0.1) 100%); padding: 25px; border-radius: 10px; border-left: 5px solid #EF4444;">
+            <h3 style="color: var(--white); margin-bottom: 15px; font-size: 1.2rem;">⚖️ AVERBADA</h3>
+            <p style="margin: 10px 0; font-size: 0.95rem;"><strong>O que é:</strong> Receita Federal confirmou entrada no exterior.</p>
+            <p style="margin: 10px 0; font-size: 0.95rem;"><strong>Ação:</strong> Exportação finalizada com sucesso!</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. PASSO A PASSO -->
+      <section style="margin: 50px 0;">
+        <div class="module animate-on-scroll">
+          <div class="module-header">
+            <div class="module-number">4</div>
+            <div class="module-title">
+              <h2>Passo a Passo: Como Criar uma DUE</h2>
+              <p>10 passos para criar e acompanhar</p>
+            </div>
+          </div>
+          <div style="padding-left: 80px;">
+            <div class="timeline">
+              <div class="timeline-item">
+                <h4>1. Coletar Informações da Mercadoria</h4>
+                <p>Pegue dados de: Quantidade, Peso, NCM, Valor, Origem (fabricante), Destino (cliente), INCOTERM.</p>
+              </div>
+
+              <div class="timeline-item">
+                <h4>2. Acessar SISCOMEX</h4>
+                <p>Entre em siscomex.receita.fazenda.gov.br com certificado digital.</p>
+              </div>
+
+              <div class="timeline-item">
+                <h4>3. Novo Registro de Exportação</h4>
+                <p>Click em "Nova DUE" e selecione o tipo (Exportação - Comercial).</p>
+              </div>
+
+              <div class="timeline-item">
+                <h4>4. Preencher Dados Básicos</h4>
+                <p>Exportador, CNPJ, Data, Incoterm, Transportadora.</p>
+              </div>
+
+              <div class="timeline-item">
+                <h4>5. Adicionar Itens (Mercadorias)</h4>
+                <p>Para cada item: Descrição, NCM, Quantidade, Peso, Valor.</p>
+              </div>
+
+              <div class="timeline-item">
+                <h4>6. Validar Dados</h4>
+                <p>O sistema valida automaticamente. Corrija erros se houver.</p>
+              </div>
+
+              <div class="timeline-item">
+                <h4>7. Transmitir DUE</h4>
+                <p>Click em "Transmitir". A DUE é enviada à Receita Federal.</p>
+              </div>
+
+              <div class="timeline-item">
+                <h4>8. Acompanhar Status</h4>
+                <p>Volte regularmente para verificar: REGISTRADA → LICENCIADA → DESEMBARAÇADA</p>
+              </div>
+
+              <div class="timeline-item">
+                <h4>9. Embarcar quando LICENCIADA</h4>
+                <p>Assim que status mudar para LICENCIADA, embarque a mercadoria.</p>
+              </div>
+
+              <div class="timeline-item">
+                <h4>10. Finalizar quando AVERBADA</h4>
+                <p>Quando status chegar em AVERBADA, exportação foi completada!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. EXEMPLO REAL -->
+      <section style="margin: 50px 0;">
+        <div class="module animate-on-scroll">
+          <div class="module-header">
+            <div class="module-number">5</div>
+            <div class="module-title">
+              <h2>Exemplo Real: Exportação de Suco de Laranja</h2>
+              <p>Caso prático passo a passo</p>
+            </div>
+          </div>
+          <div style="padding-left: 80px;">
+            
+            <div class="alert alert-info" style="margin-bottom: 20px;">
+              <div class="alert-icon">📖</div>
+              <div class="alert-content">
+                <h4>Cenário</h4>
+                <p>Limoeira Brasil exporta 20 toneladas de suco de laranja para Portugal. Vamos acompanhar a DUE.</p>
+              </div>
+            </div>
+
+            <h4 style="color: var(--white); margin-bottom: 15px; margin-top: 30px;">Dados da DUE:</h4>
+            <div style="background: linear-gradient(135deg, rgba(30, 41, 59, 0.6) 0%, rgba(51, 65, 85, 0.6) 100%); padding: 20px; border-radius: 8px; margin-bottom: 20px; border: 1px solid rgba(255, 140, 0, 0.2);">
+              <table style="width: 100%; color: var(--white); font-size: 0.95rem;">
+                <tr>
+                  <td style="padding: 10px;"><strong>Exportador:</strong></td>
+                  <td style="padding: 10px;">Limoeira Brasil LTDA</td>
+                </tr>
+                <tr>
+                  <td style="padding: 10px;"><strong>Produto:</strong></td>
+                  <td style="padding: 10px;">Suco de Laranja Concentrado</td>
+                </tr>
+                <tr>
+                  <td style="padding: 10px;"><strong>NCM:</strong></td>
+                  <td style="padding: 10px;">2009.19.10 (Suco concentrado)</td>
+                </tr>
+                <tr>
+                  <td style="padding: 10px;"><strong>Quantidade:</strong></td>
+                  <td style="padding: 10px;">20.000 kg (20 toneladas)</td>
+                </tr>
+                <tr>
+                  <td style="padding: 10px;"><strong>Valor FOB:</strong></td>
+                  <td style="padding: 10px;">USD $80.000</td>
+                </tr>
+                <tr>
+                  <td style="padding: 10px;"><strong>Destino:</strong></td>
+                  <td style="padding: 10px;">SUCOS NATURAIS PORTUGAL</td>
+                </tr>
+                <tr>
+                  <td style="padding: 10px;"><strong>Transportadora:</strong></td>
+                  <td style="padding: 10px;">Maersk Line</td>
+                </tr>
+              </table>
+            </div>
+
+            <h4 style="color: var(--white); margin-bottom: 15px;">Timeline da DUE:</h4>
+
+            <div class="timeline">
+              <div class="timeline-item">
+                <h4>Dia 01 (03/02/2026) - DUE CRIADA</h4>
+                <p><strong>Status:</strong> REGISTRADA<br>
+                <strong>Ação tomada:</strong> Departamento de Exportação criou e transmitiu a DUE no SISCOMEX com todos os dados do suco.</p>
+              </div>
+
+              <div class="timeline-item">
+                <h4>Dia 02 (04/02/2026) - LICENCIADA!</h4>
+                <p><strong>Status:</strong> LICENCIADA<br>
+                <strong>Ação tomada:</strong> Receita Federal analisou e aprovou. Suco pode embarcar. Agente chama container do porto.</p>
+              </div>
+
+              <div class="timeline-item">
+                <h4>Dia 03-05 (05-07/02/2026) - CARREGANDO</h4>
+                <p><strong>Status:</strong> LICENCIADA (mantém)<br>
+                <strong>Ação tomada:</strong> Suco carregado nos 2 containers que irão no navio Maersk. BL emitido.</p>
+              </div>
+
+              <div class="timeline-item">
+                <h4>Dia 06 (08/02/2026) - DESEMBARAÇADA</h4>
+                <p><strong>Status:</strong> DESEMBARAÇADA<br>
+                <strong>Ação tomada:</strong> Navio saiu do Brasil com o suco. Receita Federal libera. Fatura enviada a cliente.</p>
+              </div>
+
+              <div class="timeline-item">
+                <h4>Dia 16 (18/02/2026) - AVERBADA</h4>
+                <p><strong>Status:</strong> AVERBADA<br>
+                <strong>Ação tomada:</strong> Suco chegou em Portugal e Receita Federal confirmou entrada no exterior. EXPORTAÇÃO CONCLUÍDA COM SUCESSO! ✅</p>
+              </div>
+            </div>
+
+            <div class="alert alert-success" style="margin-top: 30px;">
+              <div class="alert-icon">✅</div>
+              <div class="alert-content">
+                <h4>O que aprendemos</h4>
+                <p>A DUE passou por 4 status principais em 16 dias. Em cada um, ações diferentes ocorrem. O acompanhamento é crítico para garantir que tudo funcione corretamente.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. ERROS COMUNS -->
+      <section style="margin: 50px 0;">
+        <div class="module animate-on-scroll">
+          <div class="module-header">
+            <div class="module-number">6</div>
+            <div class="module-title">
+              <h2>Erros Comuns e Como Evitar</h2>
+              <p>Situações reais que geram problemas</p>
+            </div>
+          </div>
+          <div style="padding-left: 80px;">
+
+            <div style="margin: 20px 0; padding: 20px; background: linear-gradient(135deg, rgba(239, 68, 68, 0.15) 0%, rgba(239, 68, 68, 0.05) 100%); border-radius: 8px; border-left: 4px solid #EF4444;">
+              <h4 style="color: var(--white); margin-bottom: 10px;">❌ Erro 1: NCM Incorreto</h4>
+              <p style="margin: 10px 0;"><strong>Consequência:</strong> Receita Federal rejeita a DUE ou cobra impostos errados.</p>
+              <p style="margin: 10px 0;"><strong>Solução:</strong> Consulte a Tabela de NCM (TIPI) ou peça orientação. Valide NCM antes de transmitir.</p>
+            </div>
+
+            <div style="margin: 20px 0; padding: 20px; background: linear-gradient(135deg, rgba(239, 68, 68, 0.15) 0%, rgba(239, 68, 68, 0.05) 100%); border-radius: 8px; border-left: 4px solid #EF4444;">
+              <h4 style="color: var(--white); margin-bottom: 10px;">❌ Erro 2: Embarcar Antes de LICENCIADA</h4>
+              <p style="margin: 10px 0;"><strong>Consequência:</strong> Carga fica presa no porto. Multa por irregularidade.</p>
+              <p style="margin: 10px 0;"><strong>Solução:</strong> NUNCA embarque enquanto status for REGISTRADA. Aguarde LICENCIADA.</p>
+            </div>
+
+            <div style="margin: 20px 0; padding: 20px; background: linear-gradient(135deg, rgba(239, 68, 68, 0.15) 0%, rgba(239, 68, 68, 0.05) 100%); border-radius: 8px; border-left: 4px solid #EF4444;">
+              <h4 style="color: var(--white); margin-bottom: 10px;">❌ Erro 3: DUE Expirada (60 dias)</h4>
+              <p style="margin: 10px 0;"><strong>Consequência:</strong> Carga não pode embarcar. Necessário criar nova DUE.</p>
+              <p style="margin: 10px 0;"><strong>Solução:</strong> Crie DUE perto da data de embarque. Não deixe para última hora.</p>
+            </div>
+
+            <div style="margin: 20px 0; padding: 20px; background: linear-gradient(135deg, rgba(239, 68, 68, 0.15) 0%, rgba(239, 68, 68, 0.05) 100%); border-radius: 8px; border-left: 4px solid #EF4444;">
+              <h4 style="color: var(--white); margin-bottom: 10px;">❌ Erro 4: Valor FOB Muito Diferente do Real</h4>
+              <p style="margin: 10px 0;"><strong>Consequência:</strong> Auditoria e questionamentos de preço. Possível cobrança de impostos adicionais.</p>
+              <p style="margin: 10px 0;"><strong>Solução:</strong> Declare valor real da venda. Mantenha documentação comercial.</p>
+            </div>
+
+            <div style="margin: 20px 0; padding: 20px; background: linear-gradient(135deg, rgba(239, 68, 68, 0.15) 0%, rgba(239, 68, 68, 0.05) 100%); border-radius: 8px; border-left: 4px solid #EF4444;">
+              <h4 style="color: var(--white); margin-bottom: 10px;">❌ Erro 5: Não Acompanhar Status</h4>
+              <p style="margin: 10px 0;"><strong>Consequência:</strong> Perder prazos, carga fica retida, cliente recebe mercadoria atrasada.</p>
+              <p style="margin: 10px 0;"><strong>Solução:</strong> Acompanhe DUE mínimo 3x por semana no SISCOMEX.</p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. CHECKLIST FINAL -->
+      <section style="margin: 50px 0;">
+        <div class="module animate-on-scroll">
+          <div class="module-header">
+            <div class="module-number">7</div>
+            <div class="module-title">
+              <h2>Checklist Final - Antes de Criar a DUE</h2>
+              <p>Garantir que tudo está em ordem</p>
+            </div>
+          </div>
+          <div style="padding-left: 80px;">
+
+            <div style="background: linear-gradient(135deg, rgba(34, 197, 94, 0.15) 0%, rgba(34, 197, 94, 0.05) 100%); padding: 25px; border-radius: 10px; border-left: 4px solid #22C55E;">
+              <h4 style="color: var(--white); margin-bottom: 20px;">✅ Preparação Antes de Criar DUE</h4>
+              
+              <div style="display: flex; align-items: flex-start; margin: 12px 0;">
+                <input type="checkbox" style="margin-right: 12px; margin-top: 4px; width: 18px; height: 18px;">
+                <span style="color: var(--white); font-size: 0.95rem;">Contrato de compra e venda assinado</span>
+              </div>
+
+              <div style="display: flex; align-items: flex-start; margin: 12px 0;">
+                <input type="checkbox" style="margin-right: 12px; margin-top: 4px; width: 18px; height: 18px;">
+                <span style="color: var(--white); font-size: 0.95rem;">NCM correto para produto (consultado na TIPI)</span>
+              </div>
+
+              <div style="display: flex; align-items: flex-start; margin: 12px 0;">
+                <input type="checkbox" style="margin-right: 12px; margin-top: 4px; width: 18px; height: 18px;">
+                <span style="color: var(--white); font-size: 0.95rem;">Quantidade e peso da mercadoria definidos</span>
+              </div>
+
+              <div style="display: flex; align-items: flex-start; margin: 12px 0;">
+                <input type="checkbox" style="margin-right: 12px; margin-top: 4px; width: 18px; height: 18px;">
+                <span style="color: var(--white); font-size: 0.95rem;">Valor FOB (preço de venda) confirmado</span>
+              </div>
+
+              <div style="display: flex; align-items: flex-start; margin: 12px 0;">
+                <input type="checkbox" style="margin-right: 12px; margin-top: 4px; width: 18px; height: 18px;">
+                <span style="color: var(--white); font-size: 0.95rem;">INCOTERM definido (FOB, CIF, etc)</span>
+              </div>
+
+              <div style="display: flex; align-items: flex-start; margin: 12px 0;">
+                <input type="checkbox" style="margin-right: 12px; margin-top: 4px; width: 18px; height: 18px;">
+                <span style="color: var(--white); font-size: 0.95rem;">Transportadora e navio agendados</span>
+              </div>
+
+              <div style="display: flex; align-items: flex-start; margin: 12px 0;">
+                <input type="checkbox" style="margin-right: 12px; margin-top: 4px; width: 18px; height: 18px;">
+                <span style="color: var(--white); font-size: 0.95rem;">Certificado digital do exportador disponível</span>
+              </div>
+
+              <div style="display: flex; align-items: flex-start; margin: 12px 0;">
+                <input type="checkbox" style="margin-right: 12px; margin-top: 4px; width: 18px; height: 18px;">
+                <span style="color: var(--white); font-size: 0.95rem;">Documentação fiscal pronta (NF, Packing List)</span>
+              </div>
+
+              <h4 style="color: var(--white); margin: 30px 0 20px 0;">✅ Durante o Acompanhamento</h4>
+
+              <div style="display: flex; align-items: flex-start; margin: 12px 0;">
+                <input type="checkbox" style="margin-right: 12px; margin-top: 4px; width: 18px; height: 18px;">
+                <span style="color: var(--white); font-size: 0.95rem;">Consultar SISCOMEX mínimo 3x/semana</span>
+              </div>
+
+              <div style="display: flex; align-items: flex-start; margin: 12px 0;">
+                <input type="checkbox" style="margin-right: 12px; margin-top: 4px; width: 18px; height: 18px;">
+                <span style="color: var(--white); font-size: 0.95rem;">Informar cliente sobre status atual</span>
+              </div>
+
+              <div style="display: flex; align-items: flex-start; margin: 12px 0;">
+                <input type="checkbox" style="margin-right: 12px; margin-top: 4px; width: 18px; height: 18px;">
+                <span style="color: var(--white); font-size: 0.95rem;">Embarcar assim que status mudar para LICENCIADA</span>
+              </div>
+
+              <div style="display: flex; align-items: flex-start; margin: 12px 0;">
+                <input type="checkbox" style="margin-right: 12px; margin-top: 4px; width: 18px; height: 18px;">
+                <span style="color: var(--white); font-size: 0.95rem;">Gerar BL após embarque confirmado</span>
+              </div>
+
+              <div style="display: flex; align-items: flex-start; margin: 12px 0;">
+                <input type="checkbox" style="margin-right: 12px; margin-top: 4px; width: 18px; height: 18px;">
+                <span style="color: var(--white); font-size: 0.95rem;">Faturar cliente quando DESEMBARAÇADA</span>
+              </div>
+
+              <div style="display: flex; align-items: flex-start; margin: 12px 0;">
+                <input type="checkbox" style="margin-right: 12px; margin-top: 4px; width: 18px; height: 18px;">
+                <span style="color: var(--white); font-size: 0.95rem;">Registrar conclusão quando AVERBADA</span>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- RESUMO FINAL -->
+      <section style="margin: 50px 0;">
+        <div class="alert alert-success">
+          <div class="alert-icon">🎯</div>
+          <div class="alert-content">
+            <h4>Parabéns! Você domina o processo de DUE!</h4>
+            <p>Você aprendeu os 4 status, como criar uma DUE, o passo a passo completo, viu um exemplo real e conhece os erros a evitar. Agora pratique com operações reais e sempre acompanhe seus embarques no SISCOMEX!</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <h3>Hai Logistics - Campus Educacional</h3>
+      <p>Movendo seu Sucesso em Logística Internacional</p>
+      
+      <div class="footer-links">
+        <a href="../index.html">Início</a>
+        <a href="tutoriais.html">Tutoriais</a>
+        <a href="cartilha-importacao.html">Cartilha</a>
+        <a href="curso-procomex.html">Curso Procomex</a>
+        <a href="https://www.hailogistics.com.br" target="_blank">Site Oficial</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Hai Logistics. Todos os direitos reservados.</p>
+        <p>Desenvolvido com ❤️ para o sucesso operacional</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+
+</body>
+</html>

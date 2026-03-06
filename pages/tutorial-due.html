@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tutorial DUE - Hai Logistics</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="header-container">
+    <a href="../index.html" class="logo"><div class="logo-text"><strong>Hai Logistics</strong></div></a>
+    <nav><a href="../index.html">Início</a><a href="tutoriais.html">Tutoriais</a></nav>
+  </header>
+
+  <main class="container">
+
+      .alert-danger {
+          background: rgba(231, 76, 60, 0.1);
+          border-color: #e74c3c;
+      }
+
+      .alert-danger .alert-icon {
+          color: #e74c3c;
+      }
+
+      .alert-content p {
+          color: #ffffff;
+          margin: 0;
+      }
+
+      /* Timeline */
+      .timeline {
+          position: relative;
+          padding: 20px 0;
+          margin: 30px 0;
+      }
+
+      .timeline::before {
+          content: '';
+          position: absolute;
+          left: 30px;
+          top: 0;
+          bottom: 0;
+          width: 2px;
+          background: #e94560;
+      }
+
+      .timeline-item {
+          margin-bottom: 30px;
+          padding-left: 100px;
+          position: relative;
+      }
+
+      .timeline-marker {
+          position: absolute;
+          left: 0;
+          width: 60px;
+          height: 60px;
+          background: #0f3460;
+          border: 3px solid #e94560;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: #e94560;
+          font-weight: bold;
+          font-size: 0.9rem;
+      }
+
+      .timeline-content {
+          background: #16213e;
+          padding: 20px;
+          border-radius: 8px;
+          border-left: 3px solid #e94560;
+      }
+
+      .timeline-content h4 {
+          color: #ffffff;
+          margin-bottom: 8px;
+      }
+
+      .timeline-content p {
+          color: #b0b0b0;
+          margin: 0;
+      }
+
+      /* Checklist */
+      .checklist {
+          background: #16213e;
+          padding: 20px;
+          border-radius: 8px;
+          margin: 20px 0;
+      }
+
+      .checklist-item {
+          display: flex;
+          align-items: flex-start;
+          gap: 12px;
+          margin-bottom: 15px;
+          padding-bottom: 15px;
+          border-bottom: 1px solid #2d4059;
+      }
+
+      .checklist-item:last-child {
+          border-bottom: none;
+          margin-bottom: 0;
+          padding-bottom: 0;
+      }
+
+      .checkbox {
+          width: 24px;
+          height: 24px;
+          border: 2px solid #e94560;
+          border-radius: 4px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          cursor: pointer;
+          flex-shrink: 0;
+          background: transparent;
+          transition: all 0.3s ease;
+      }
+
+      .checkbox:hover {
+          background: rgba(233, 69, 96, 0.1);
+      }
+
+      .checkbox.checked {
+          background: #e94560;
+      }
+
+      .checkbox.checked::after {
+          content: '✓';
+          color: #ffffff;
+          font-weight: bold;
+      }
+
+      .checklist-label {
+          color: #e0e0e0;
+          cursor: pointer;
+          flex: 1;
+      }
+
+      /* Grid Layout */
+      .grid {
+          display: grid;
+          gap: 20px;
+          margin: 20px 0;
+      }
+
+      .grid-2 {
+          grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      }
+
+      .grid-3 {
+          grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      }
+
+      .card {
+          background: #16213e;
+          padding: 20px;
+          border-radius: 8px;
+          border-left: 3px solid #e94560;
+          transition: all 0.3s ease;
+      }
+
+      .card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 10px 25px rgba(233, 69, 96, 0.15);
+      }
+
+      .card h4 {
+          color: #ffffff;
+          margin-bottom: 10px;
+      }
+
+      .card p {
+          color: #b0b0b0;
+          font-size: 0.95rem;
+      }
+
+      /* Table */
+      .table-responsive {
+          overflow-x: auto;
+          margin: 20px 0;
+      }
+
+      table {
+          width: 100%;
+          border-collapse: collapse;
+          background: #16213e;
+          border-radius: 8px;
+          overflow: hidden;
+      }
+
+      thead {
+          background: #0f3460;
+      }
+
+      th {
+          padding: 15px;
+          text-align: left;
+          color: #e94560;
+          font-weight: 600;
+          border-bottom: 2px solid #e94560;
+      }
+
+      td {
+          padding: 12px 15px;
+          color: #e0e0e0;
+          border-bottom: 1px solid #2d4059;
+      }
+
+      tr:last-child td {
+          border-bottom: none;
+      }
+
+      tr:hover {
+          background: #1a4d6d;
+      }
+
+      /* Navigation */
+      .tutorial-nav {
+          display: flex;
+          gap: 10px;
+          margin-top: 40px;
+          flex-wrap: wrap;
+          justify-content: center;
+      }
+
+      .nav-btn {
+          padding: 12px 25px;
+          background: #0f3460;
+          color: #ffffff;
+          border: 2px solid #e94560;
+          border-radius: 8px;
+          cursor: pointer;
+          font-size: 1rem;
+          transition: all 0.3s ease;
+          text-decoration: none;
+          display: inline-block;
+      }
+
+      .nav-btn:hover {
+          background: #e94560;
+          color: #ffffff;
+      }
+
+      .nav-btn.primary {
+          background: #e94560;
+          color: #ffffff;
+      }
+
+      .nav-btn.primary:hover {
+          background: #d63d52;
+      }
+
+      /* Stats */
+      .stats-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+          gap: 20px;
+          margin: 30px 0;
+      }
+
+      .stat-box {
+          background: #16213e;
+          padding: 25px;
+          border-radius: 8px;
+          text-align: center;
+          border-top: 3px solid #e94560;
+      }
+
+      .stat-number {
+          font-size: 2.5rem;
+          color: #e94560;
+          font-weight: bold;
+          margin-bottom: 10px;
+      }
+
+      .stat-label {
+          color: #b0b0b0;
+          font-size: 0.95rem;
+      }
+
+      .container-main {
+          max-width: 1200px;
+          margin: 0 auto;
+          padding: 40px 20px;
+      }
+    </style>
+
+    <div class="container-main">
+
+      <!-- Hero Section -->
+      <section class="hero-section">
+          <h1>🚀 DUE - Declaração Única de Exportação</h1>
+          <p>Guia completo para exportadores brasileiros</p>
+          <div class="badge-container">
+              <span class="badge badge-level">📊 Intermediário</span>
+              <span class="badge badge-time">⏱️ 20 min de leitura</span>
+              <span class="badge badge-updated">✅ Atualizado 2026</span>
+          </div>
+      </section>
+
+      <!-- Accordion Sections -->
+      <section class="accordion-section">
+
+          <!-- Section 1: O que é DUE -->
+          <div class="accordion-item active">
+              <div class="accordion-header">
+                  <h3>1️⃣ O que é DUE?</h3>
+                  <span class="accordion-icon">▼</span>
+              </div>
+              <div class="accordion-content">
+                  <div class="content-text">
+                      <p>A <strong>DUE (Declaração Única de Exportação)</strong> é o principal documento eletrônico utilizado para registrar e controlar todas as exportações brasileiras. Ela substitui vários formulários anteriores e centraliza informações sobre o produto, transportador, importador estrangeiro e dados da transação.</p>
+                  </div>
+
+                  <div class="alert alert-info">
+                      <div class="alert-icon">ℹ️</div>
+                      <div class="alert-content">
+                          <p><strong>Definição Oficial:</strong> A DUE é um registro obrigatório no Sistema Integrado de Comércio Exterior (Siscomex) para toda exportação brasileira.</p>
+                      </div>
+                  </div>
+
+                  <div class="content-text">
+                      <p><strong>Características principais:</strong></p>
+                  </div>
+
+                  <div class="grid grid-2">
+                      <div class="card">
+                          <h4>📋 Formato Eletrônico</h4>
+                          <p>Preenchida 100% via Siscomex, sem papel físico obrigatório.</p>
+                      </div>
+                      <div class="card">
+                          <h4>🔗 Integrada</h4>
+                          <p>Conectada a múltiplos órgãos (Receita Federal, BACEN, Anvisa, etc)</p>
+                      </div>
+                      <div class="card">
+                          <h4>📊 Rastreável</h4>
+                          <p>Permite monitoramento em tempo real desde a origem até o porto.</p>
+                      </div>
+                      <div class="card">
+                          <h4>🛡️ Segura</h4>
+                          <p>Auditada e certificada com dados protegidos e auditáveis.</p>
+                      </div>
+                  </div>
+              </div>
+          </div>
+
+          <!-- Section 2: Para que serve -->
+          <div class="accordion-item">
+              <div class="accordion-header">
+                  <h3>2️⃣ Para que serve a DUE?</h3>
+                  <span class="accordion-icon">▼</span>
+              </div>
+              <div class="accordion-content">
+                  <div class="content-text">
+                      <p>A DUE serve para múltiplos propósitos no processo de exportação:</p>
+                  </div>
+
+                  <div class="timeline">
+                      <div class="timeline-item">
+                          <div class="timeline-marker">1</div>
+                          <div class="timeline-content">
+                              <h4>Registro Oficial</h4>
+                              <p>Registrar a operação de exportação perante a Receita Federal.</p>
+                          </div>
+                      </div>
+                      <div class="timeline-item">
+                          <div class="timeline-marker">2</div>
+                          <div class="timeline-content">
+                              <h4>Controle Aduaneiro</h4>
+                              <p>Permitir a conferência fiscal e documental dos produtos.</p>
+                          </div>
+                      </div>
+                      <div class="timeline-item">
+                          <div class="timeline-marker">3</div>
+                          <div class="timeline-content">
+                              <h4>Controle Cambial</h4>
+                              <p>Registrar a transação no Banco Central para acompanhamento das remessas.</p>
+                          </div>
+                      </div>
+                      <div class="timeline-item">
+                          <div class="timeline-marker">4</div>
+                          <div class="timeline-content">
+                              <h4>Estatísticas Comerciais</h4>
+                              <p>Gerando dados para estatísticas de comércio exterior do país.</p>
+                          </div>
+                      </div>
+                      <div class="timeline-item">
+                          <div class="timeline-marker">5</div>
+                          <div class="timeline-content">
+                              <h4>Análise de Risco</h4>
+                              <p>Permitindo consulta prévia para avaliar risco das operações.</p>
+                          </div>
+                      </div>
+                  </div>
+
+                  <div class="alert alert-success">
+                      <div class="alert-icon">✓</div>
+                      <div class="alert-content">
+                          <p>A DUE é essencial para que sua exportação seja lícita e reconhecida internacionalmente!</p>
+                      </div>
+                  </div>
+              </div>
+          </div>
+
+          <!-- Section 3: Quem utiliza -->
+          <div class="accordion-item">
+              <div class="accordion-header">
+                  <h3>3️⃣ Quem utiliza a DUE?</h3>
+                  <span class="accordion-icon">▼</span>
+              </div>
+              <div class="accordion-content">
+                  <div class="content-text">
+                      <p>Vários atores participam do processo de DUE:</p>
+                  </div>
+
+                  <div class="grid grid-3">
+                      <div class="card">
+                          <h4>🏭 Exportador</h4>
+                          <p>Responsável por fornecer dados dos produtos, quantidades, valores e destino.</p>
+                      </div>
+                      <div class="card">
+                          <h4>📋 Despachante</h4>
+                          <p>Profissional que preenche e protocoliza a DUE no Siscomex em nome do exportador.</p>
+                      </div>
+                      <div class="card">
+                          <h4>🚚 Transportadora</h4>
+                          <p>Fornece dados do transporte e responsável pela entrega até o porto/aeroporto.</p>
+                      </div>
+                      <div class="card">
+                          <h4>🏢 Agente de Carga</h4>
+                          <p>Coordena o embarque e prestação de serviços portuários/aeroportuários.</p>
+                      </div>
+                      <div class="card">
+                          <h4>🔍 Receita Federal</h4>
+                          <p>Órgão que analisa risco e autoriza (ou não) o despacho.</p>
+                      </div>
+                      <div class="card">
+                          <h4>🌍 Importador</h4>
+                          <p>Estrangeiro que recebe os dados via agentes aduaneros do país destino.</p>
+                      </div>
+                  </div>
+
+                  <div class="alert alert-warning">
+                      <div class="alert-icon">⚠️</div>
+                      <div class="alert-content">
+                          <p><strong>Importante:</strong> Todos os envolvidos são responsáveis pela veracidade dos dados informados na DUE.</p>
+                      </div>
+                  </div>
+              </div>
+          </div>
+
+          <!-- Section 4: Passo a Passo -->
+          <div class="accordion-item">
+              <div class="accordion-header">
+                  <h3>4️⃣ Passo a Passo - Como fazer uma DUE</h3>
+                  <span class="accordion-icon">▼</span>
+              </div>
+              <div class="accordion-content">
+                  <div class="timeline">
+                      <div class="timeline-item">
+                          <div class="timeline-marker">1</div>
+                          <div class="timeline-content">
+                              <h4>Coleta de Dados</h4>
+                              <p><strong>O que fazer:</strong> Reunir informações do exportador (CNPJ, endereço), produto (descrição, NCM, peso), importador (dados completos do cliente exterior), valores, Incoterms e dados de transporte.</p>
+                          </div>
+                      </div>
+                      <div class="timeline-item">
+                          <div class="timeline-marker">2</div>
+                          <div class="timeline-content">
+                              <h4>Acesso ao Siscomex</h4>
+                              <p><strong>O que fazer:</strong> Acessar o Siscomex com certificado digital (e-CPF ou e-CNPJ) válido. O despachante é quem normalmente faz esse acesso.</p>
+                          </div>
+                      </div>
+                      <div class="timeline-item">
+                          <div class="timeline-marker">3</div>
+                          <div class="timeline-content">
+                              <h4>Declaração do Produto</h4>
+                              <p><strong>O que fazer:</strong> Preencher dados da mercadoria: descrição comercial, NCM (Nomenclatura Comum do Mercosul), peso, quantidade, unidade de medida, valor unitário e total.</p>
+                          </div>
+                      </div>
+                      <div class="timeline-item">
+                          <div class="timeline-marker">4</div>
+                          <div class="timeline-content">
+                              <h4>Dados do Transporte</h4>
+                              <p><strong>O que fazer:</strong> Informar modal (marítimo, aéreo, rodoviário), armadora/companhia, conhecimento de embarque (B/L ou AWB), porto/aeroporto de saída e chegada.</p>
+                          </div>
+                      </div>
+                      <div class="timeline-item">
+                          <div class="timeline-marker">5</div>
+                          <div class="timeline-content">
+                              <h4>Informações do Importador</h4>
+                              <p><strong>O que fazer:</strong> Preencher nome completo, endereço, país, documentação válida (País Tax ID ou similar).</p>
+                          </div>
+                      </div>
+                      <div class="timeline-item">
+                          <div class="timeline-marker">6</div>
+                          <div class="timeline-content">
+                              <h4>Validação de Registros</h4>
+                              <p><strong>O que fazer:</strong> O Siscomex valida automaticamente se há RCs (Registro de Crédito) ativo e se o exportador está em dia com órgãos anuentes.</p>
+                          </div>
+                      </div>
+                      <div class="timeline-item">
+                          <div class="timeline-marker">7</div>
+                          <div class="timeline-content">
+                              <h4>Protocolo e Transmissão</h4>
+                              <p><strong>O que fazer:</strong> Transmitir a DUE no Siscomex. Ela recebe um número de protocolo (ou número de DUE).</p>
+                          </div>
+                      </div>
+                      <div class="timeline-item">
+                          <div class="timeline-marker">8</div>
+                          <div class="timeline-content">
+                              <h4>Análise de Risco</h4>
+                              <p><strong>O que fazer:</strong> A Receita Federal analisa a DUE classificando como verde (liberada), amarela (análise documental) ou vermelha (inspeção física).</p>
+                          </div>
+                      </div>
+                      <div class="timeline-item">
+                          <div class="timeline-marker">9</div>
+                          <div class="timeline-content">
+                              <h4>Despacho Aduaneiro</h4>
+                              <p><strong>O que fazer:</strong> Conforme resultado do risco, realizar despacho no porto/aeroporto e embarque da mercadoria.</p>
+                          </div>
+                      </div>
+                      <div class="timeline-item">
+                          <div class="timeline-marker">10</div>
+                          <div class="timeline-content">
+                              <h4>Fechamento e Certificado</h4>
+                              <p><strong>O que fazer:</strong> Após embarque, fechar a DUE e obter certificados necessários conforme tipo de operação.</p>
+                          </div>
+                      </div>
+                  </div>
+
+                  <div class="alert alert-info">
+                      <div class="alert-icon">ℹ️</div>
+                      <div class="alert-content">
+                          <p><strong>Timing:</strong> Uma DUE típica é protocolizada 30-60 dias antes do embarque para permitir a análise de risco.</p>
+                      </div>
+                  </div>
+              </div>
+          </div>
+
+          <!-- Section 5: Exemplo Real COMEX -->
+          <div class="accordion-item">
+              <div class="accordion-header">
+                  <h3>5️⃣ Exemplo Real COMEX - Exportação de Suco de Laranja</h3>
+                  <span class="accordion-icon">▼</span>
+              </div>
+              <div class="accordion-content">
+                  <div class="content-text">
+                      <p><strong>🏭 Cenário:</strong> Uma empresa brasileira "AgroBrasil Exportações LTDA" deseja exportar 20 toneladas de suco de laranja concentrado para um importador nos EUA.</p>
+                  </div>
+
+                  <div class="alert alert-success">
+                      <div class="alert-icon">✓</div>
+                      <div class="alert-content">
+                          <p>Vamos acompanhar esta operação passo a passo, com dados reais e valores.</p>
+                      </div>
+                  </div>
+
+                  <div class="table-responsive">
+                      <table>
+                          <thead>
+                              <tr>
+                                  <th>Campo DUE</th>
+                                  <th>Valor / Descrição</th>
+                                  <th>Explicação</th>
+                              </tr>
+                          </thead>
+                          <tbody>
+                              <tr>
+                                  <td><strong>Exportador</strong></td>
+                                  <td>AgroBrasil Exportações LTDA (CNPJ: 12.345.678/0001-90)</td>
+                                  <td>Dados da empresa que realiza a exportação</td>
+                              </tr>
+                              <tr>
+                                  <td><strong>Importador</strong></td>
+                                  <td>Green Juice Inc., New York, USA (Tax ID: 98-7654321)</td>
+                                  <td>Dados completos do cliente exterior</td>
+                              </tr>
+                              <tr>
+                                  <td><strong>Incoterms</strong></td>
+                                  <td>FOB (Free on Board) - Santos</td>
+                                  <td>Frete por conta do importador após embarque</td>
+                              </tr>
+                              <tr>
+                                  <td><strong>NCM</strong></td>
+                                  <td>2009.11.10 (Suco de laranja, não fermentado)</td>
+                                  <td>Classificação alfandegária que determina impostos</td>
+                              </tr>
+                              <tr>
+                                  <td><strong>Descrição</strong></td>
+                                  <td>Suco de laranja concentrado 65° Brix, 1000L</td>
+                                  <td>Descrição comercial precisa do produto</td>
+                              </tr>
+                              <tr>
+                                  <td><strong>Quantidade</strong></td>
+                                  <td>20.000 litros (20 toneladas)</td>
+                                  <td>Total em volume conforme padrão do produto</td>
+                              </tr>
+                              <tr>
+                                  <td><strong>Valor Unit</strong></td>
+                                  <td>USD 5,00 por litro</td>
+                                  <td>Preço acordado com o importador</td>
+                              </tr>
+                              <tr>
+                                  <td><strong>Valor Total</strong></td>
+                                  <td>USD 100.000,00</td>
+                                  <td>20.000 L × USD 5,00</td>
+                              </tr>
+                              <tr>
+                                  <td><strong>Modal</strong></td>
+                                  <td>Marítimo - Container refrigerado</td>
+                                  <td>Transporte adequado para produto perecível</td>
+                              </tr>
+                              <tr>
+                                  <td><strong>B/L</strong></td>
+                                  <td>SHIPX123456789</td>
+                                  <td>Conhecimento de embarque da transportadora</td>
+                              </tr>
+                              <tr>
+                                  <td><strong>Porto Saída</strong></td>
+                                  <td>Santos (Brasil)</td>
+                                  <td>Principal porto para produtos refrigerados</td>
+                              </tr>
+                              <tr>
+                                  <td><strong>Porto Chegada</strong></td>
+                                  <td>New York (USA)</td>
+                                  <td>Destino final do importador</td>
+                              </tr>
+                          </tbody>
+                      </table>
+                  </div>
+
+                  <div class="content-text">
+                      <p><strong>📊 Cronograma da Operação:</strong></p>
+                  </div>
+
+                  <div class="timeline">
+                      <div class="timeline-item">
+                          <div class="timeline-marker">01/03</div>
+                          <div class="timeline-content">
+                              <h4>Protocolização DUE</h4>
+                              <p>Despachante protocoliza DUE no Siscomex. Recebe número 1234567.</p>
+                          </div>
+                      </div>
+                      <div class="timeline-item">
+                          <div class="timeline-marker">01/03</div>
+                          <div class="timeline-content">
+                              <h4>Análise de Risco</h4>
+                              <p>Receita Federal analisa. Para suco = RISCO VERDE (liberada automaticamente)</p>
+                          </div>
+                      </div>
+                      <div class="timeline-item">
+                          <div class="timeline-marker">01-14/03</div>
+                          <div class="timeline-content">
+                              <h4>Preparação do Embarque</h4>
+                              <p>Empresa coleta mercadoria, embala em containers refrigerados, transporta para Santos.</p>
+                          </div>
+                      </div>
+                      <div class="timeline-item">
+                          <div class="timeline-marker">15/03</div>
+                          <div class="timeline-content">
+                              <h4>Embarque Efetivo</h4>
+                              <p>Container é carregado no navio. Agente de carga emite B/L SHIPX123456789.</p>
+                          </div>
+                      </div>
+                      <div class="timeline-item">
+                          <div class="timeline-marker">17/03</div>
+                          <div class="timeline-content">
+                              <h4>Fechamento DUE</h4>
+                              <p>Após embarque confirmado, despachante clica "Fechar" a DUE. Status = "SAIU".</p>
+                          </div>
+                      </div>
+                      <div class="timeline-item">
+                          <div class="timeline-marker">27/03</div>
+                          <div class="timeline-content">
+                              <h4>Chegada no Destino</h4>
+                              <p>Container chega em New York. Importador retira mercadoria na alfândega americana.</p>
+                          </div>
+                      </div>
+                  </div>
+
+                  <div class="alert alert-success">
+                      <div class="alert-icon">✓</div>
+                      <div class="alert-content">
+                          <p>Este exemplo mostra uma exportação bem-sucedida com processo sem complicações! Margem operacional forte para o exportador.</p>
+                      </div>
+                  </div>
+              </div>
+          </div>
+
+          <!-- Section 6: Erros Comuns -->
+          <div class="accordion-item">
+              <div class="accordion-header">
+                  <h3>6️⃣ Erros Comuns - O que NÃO fazer</h3>
+                  <span class="accordion-icon">▼</span>
+              </div>
+              <div class="accordion-content">
+                  <div class="grid grid-2">
+                      <div>
+                          <div class="alert alert-danger">
+                              <div class="alert-icon">❌</div>
+                              <div class="alert-content">
+                                  <p><strong>Erro 1: NCM Incorreto</strong><br>
+                                  Usar código NCM errado pode acarretar retenção, multa ou devolução da mercadoria.</p>
+                              </div>
+                          </div>
+                      </div>
+
+                      <div>
+                          <div class="alert alert-danger">
+                              <div class="alert-icon">❌</div>
+                              <div class="alert-content">
+                                  <p><strong>Erro 2: Dados do Importador Incompletos</strong><br>
+                                  Importador sem endereço válido gera bloqueio e necessidade de retificação.</p>
+                              </div>
+                          </div>
+                      </div>
+
+                      <div>
+                          <div class="alert alert-danger">
+                              <div class="alert-icon">❌</div>
+                              <div class="alert-content">
+                                  <p><strong>Erro 3: Valor Subenumerado</strong><br>
+                                  Informar valor menor que o real para fugir de impostos é fraude e gera multa.</p>
+                              </div>
+                          </div>
+                      </div>
+
+                      <div>
+                          <div class="alert alert-danger">
+                              <div class="alert-icon">❌</div>
+                              <div class="alert-content">
+                                  <p><strong>Erro 4: Protocolizar Sem RC Ativo</strong><br>
+                                  DUE é rejeitada se não houver Registro de Crédito ativo na empresa.</p>
+                              </div>
+                          </div>
+                      </div>
+
+                      <div>
+                          <div class="alert alert-danger">
+                              <div class="alert-icon">❌</div>
+                              <div class="alert-content">
+                                  <p><strong>Erro 5: Certificado Digital Vencido</strong><br>
+                                  Sem certificado válido, não é possível acessar o Siscomex.</p>
+                              </div>
+                          </div>
+                      </div>
+
+                      <div>
+                          <div class="alert alert-danger">
+                              <div class="alert-icon">❌</div>
+                              <div class="alert-content">
+                                  <p><strong>Erro 6: Esquecer de Fechar a DUE</strong><br>
+                                  Se não fechar após embarque, a DUE fica pendurada e não gera estatísticas.</p>
+                              </div>
+                          </div>
+                      </div>
+
+                      <div>
+                          <div class="alert alert-danger">
+                              <div class="alert-icon">❌</div>
+                              <div class="alert-content">
+                                  <p><strong>Erro 7: Discrepância Comercial</strong><br>
+                                  Quantidade/especificação diferente na NF e DUE gera inconsistência.</p>
+                              </div>
+                          </div>
+                      </div>
+
+                      <div>
+                          <div class="alert alert-danger">
+                              <div class="alert-icon">❌</div>
+                              <div class="alert-content">
+                                  <p><strong>Erro 8: Transporte Incoerente</strong><br>
+                                  Modal ou transportadora que não existe causa rejeição.</p>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+
+                  <div class="alert alert-warning">
+                      <div class="alert-icon">⚠️</div>
+                      <div class="alert-content">
+                          <p><strong>Consequências de Erros:</strong> Bloqueio de DUE, multas da Receita Federal, atrasos no despacho, despesas extras com retificação e possível devolução da carga.</p>
+                      </div>
+                  </div>
+              </div>
+          </div>
+
+          <!-- Section 7: Checklist -->
+          <div class="accordion-item">
+              <div class="accordion-header">
+                  <h3>7️⃣ Checklist - Antes de Protocolizar a DUE</h3>
+                  <span class="accordion-icon">▼</span>
+              </div>
+              <div class="accordion-content">
+                  <div class="checklist">
+                      <div class="checklist-item">
+                          <div class="checkbox"></div>
+                          <label class="checklist-label">✓ Dados da empresa exportadora completos (CNPJ, razão social, endereço)</label>
+                      </div>
+                      <div class="checklist-item">
+                          <div class="checkbox"></div>
+                          <label class="checklist-label">✓ Registro de Crédito (RC) ativo e vigente</label>
+                      </div>
+                      <div class="checklist-item">
+                          <div class="checkbox"></div>
+                          <label class="checklist-label">✓ Certificado digital válido (e-CPF ou e-CNPJ)</label>
+                      </div>
+                      <div class="checklist-item">
+                          <div class="checkbox"></div>
+                          <label class="checklist-label">✓ NCM verificado e correto para o produto</label>
+                      </div>
+                      <div class="checklist-item">
+                          <div class="checkbox"></div>
+                          <label class="checklist-label">✓ Descrição comercial clara e específica</label>
+                      </div>
+                      <div class="checklist-item">
+                          <div class="checkbox"></div>
+                          <label class="checklist-label">✓ Quantidade e peso verificados com NFe</label>
+                      </div>
+                      <div class="checklist-item">
+                          <div class="checkbox"></div>
+                          <label class="checklist-label">✓ Valores (unitário e total) conferidos e coerentes</label>
+                      </div>
+                      <div class="checklist-item">
+                          <div class="checkbox"></div>
+                          <label class="checklist-label">✓ Moeda de cotação conforme contrato</label>
+                      </div>
+                      <div class="checklist-item">
+                          <div class="checkbox"></div>
+                          <label class="checklist-label">✓ Incoterms correto conforme negociação</label>
+                      </div>
+                      <div class="checklist-item">
+                          <div class="checkbox"></div>
+                          <label class="checklist-label">✓ Importador: nome, endereço, país, Tax ID válido</label>
+                      </div>
+                      <div class="checklist-item">
+                          <div class="checkbox"></div>
+                          <label class="checklist-label">✓ Modal de transporte confirmado</label>
+                      </div>
+                      <div class="checklist-item">
+                          <div class="checkbox"></div>
+                          <label class="checklist-label">✓ Armadora/Companhia aérea válida</label>
+                      </div>
+                      <div class="checklist-item">
+                          <div class="checkbox"></div>
+                          <label class="checklist-label">✓ Porto/aeroporto de partida e chegada confirmados</label>
+                      </div>
+                      <div class="checklist-item">
+                          <div class="checkbox"></div>
+                          <label class="checklist-label">✓ Data estimada de embarque > data de protocolo + 30 dias</label>
+                      </div>
+                      <div class="checklist-item">
+                          <div class="checkbox"></div>
+                          <label class="checklist-label">✓ Nenhum campo vago - tudo completo e verificado</label>
+                      </div>
+                      <div class="checklist-item">
+                          <div class="checkbox"></div>
+                          <label class="checklist-label">✓ Documentação de suporte pronta (NF, PO, contrato)</label>
+                      </div>
+                      <div class="checklist-item">
+                          <div class="checkbox"></div>
+                          <label class="checklist-label">✓ Empresa em dia com Receita Federal e BACEN</label>
+                      </div>
+                      <div class="checklist-item">
+                          <div class="checkbox"></div>
+                          <label class="checklist-label">✓ Últimas DUEs foram bem-sucedidas</label>
+                      </div>
+                  </div>
+
+                  <div class="alert alert-success">
+                      <div class="alert-icon">✓</div>
+                      <div class="alert-content">
+                          <p>Se você marcou TODOS os itens, sua DUE está pronta para protocolização! 🎉</p>
+                      </div>
+                  </div>
+              </div>
+          </div>
+
+      </section>
+
+      <!-- Stats Section -->
+      <section style="margin-top: 50px;">
+          <h2 style="color: #ffffff; margin-bottom: 30px; text-align: center; font-size: 1.8rem;">📊 Números da DUE no Brasil em 2025</h2>
+          <div class="stats-grid">
+              <div class="stat-box">
+                  <div class="stat-number">2,500+</div>
+                  <div class="stat-label">DUEs processadas diariamente</div>
+              </div>
+              <div class="stat-box">
+                  <div class="stat-number">98%</div>
+                  <div class="stat-label">Taxa de aprovação (risco verde)</div>
+              </div>
+              <div class="stat-box">
+                  <div class="stat-number">$250B</div>
+                  <div class="stat-label">Valor anual exportado via DUE</div>
+              </div>
+              <div class="stat-box">
+                  <div class="stat-number">4 min</div>
+                  <div class="stat-label">Tempo médio análise de risco</div>
+              </div>
+          </div>
+      </section>
+
+      <!-- Final CTA -->
+      <section style="background: #0f3460; padding: 40px; border-radius: 10px; text-align: center; margin-top: 50px; margin-bottom: 40px;">
+          <h2 style="color: #ffffff; margin-bottom: 20px;">Pronto para exportar com segurança?</h2>
+          <p style="color: #b0b0b0; margin-bottom: 30px; font-size: 1.1rem;">Consulte um despachante aduaneiro certificado ou continue estudando os demais tutoriais.</p>
+          
+          <div class="tutorial-nav">
+              <a href="tutorial-embarques.html" class="nav-btn">← Voltar</a>
+              <a href="tutoriais.html" class="nav-btn">Todos os Tutoriais</a>
+              <a href="curso-procomex.html" class="nav-btn primary">Próximo: Procomex →</a>
+          </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- ============================================
+       RODAPÉ
+       ============================================ -->
+  <footer>
+    <div class="footer-content">
+      <h3>Hai Logistics - Campus Educacional</h3>
+      <p>Movendo seu Sucesso em Logística Internacional</p>
+      
+      <div class="footer-links">
+        <a href="../index.html">Início</a>
+        <a href="tutoriais.html">Tutoriais</a>
+        <a href="cartilha-importacao.html">Cartilha</a>
+        <a href="curso-procomex.html">Curso Procomex</a>
+        <a href="https://www.hailogistics.com.br" target="_blank">Site Oficial</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Hai Logistics. Todos os direitos reservados.</p>
+        <p>Desenvolvido com ❤️ para o sucesso operacional</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+
+</body>
+</html>
